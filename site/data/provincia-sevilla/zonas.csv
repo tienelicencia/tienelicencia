@@ -1,15 +1,15 @@
 ﻿zona,viviendas_turisticas_registradas,plazas,viviendas_catastro,pct_viviendas_turisticas,pct_viviendas_anunciadas_ine
-Sevilla,9504,45826,327217,2.9,2.12
+Sevilla,9502,45819,327217,2.9,2.12
 Alcala de Guadaira,145,934,33333,0.4,0.24
-Dos Hermanas,139,816,57647,0.2,0.17
+Dos Hermanas,140,821,57647,0.2,0.17
 Mairena del Aljarafe,137,786,19756,0.7,0.41
 Carmona,124,746,15507,0.8,0.69
-San Juan de Aznalfarache,81,417,10588,0.8,0.51
+San Juan de Aznalfarache,82,425,10588,0.8,0.51
 Ecija,76,420,18611,0.4,0.36
-Camas,75,395,13125,0.6,0.32
+Camas,76,408,13125,0.6,0.32
 Tomares,72,410,10303,0.7,0.33
+Espartinas,53,345,6667,0.8,0.57
 Gelves,53,300,4722,1.1,0.72
-Espartinas,52,339,6667,0.8,0.57
 Valencina de la Concepcion,51,329,3571,1.4,0.98
 Guillena,46,367,6825,0.7,0.63
 "Ronquillo, el",46,236,1325,3.5,1.66
@@ -67,12 +67,12 @@ Tocina,3,14,4545,0.1,0.11
 Castilleja de Guzman,3,21,,,0.0
 Carrion de los Cespedes,3,18,1429,0.2,0.28
 "Cabezas de San Juan, las",3,17,10000,0.0,0.01
-"Campana, la",3,26,2500,0.1,0.16
 San Nicolas del Puerto,3,22,541,0.6,0.74
 "Puebla de los Infantes, la",3,19,2083,0.1,0.48
 Benacazon,3,20,3000,0.1,0.1
 Fuentes de Andalucia,3,22,3667,0.1,0.3
 Alanis,3,28,1250,0.2,0.32
+"Campana, la",3,26,2500,0.1,0.16
 Cañada Rosal,3,14,1667,0.2,0.24
 Villamanrique de la Condesa,3,24,2333,0.1,0.3
 Villanueva de San Juan,2,10,862,0.2,0.58
@@ -89,6 +89,6 @@ Pruna,1,4,,,0.0
 Badolatosa,1,14,1579,0.1,0.19
 "Roda de Andalucia, la",1,6,2000,0.1,0.1
 Aguadulce,1,8,1250,0.1,0.08
-"Molares, los",1,12,,,0.0
 Lora de Estepa,1,8,,,0.0
 Pedrera,1,4,2353,0.0,0.34
+"Molares, los",1,12,,,0.0

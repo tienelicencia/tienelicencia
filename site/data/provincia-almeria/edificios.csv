@@ -1,6 +1,6 @@
 ﻿edificio,barrio_o_municipio,viviendas_turisticas,plazas
 Juan Sebastian el Cano 3,Vera,145,610
-Tomillo 2,Vera,140,686
+Tomillo 2,Vera,141,692
 Madrid 9,Pulpi,135,674
 Ciudad de Alicante 6,Vera,121,591
 Califato 5,Mojacar,104,494
@@ -12,20 +12,20 @@ Ciudad de Tarragona 3,Vera,78,300
 Tortuga Boba 3,Vera,71,222
 Moro Manco 1,Mojacar,65,312
 Lisboa 2,Pulpi,62,306
-Arquitecto Julian Laguna 35,"Ejido, el",59,256
 Del Descubrimiento 5,Vera,58,274
+Arquitecto Julian Laguna 35,"Ejido, el",58,252
+Europa 7,Pulpi,58,305
 Las Higueras 95,Vicar,56,237
-Europa 7,Pulpi,56,295
 Alcazaba 115,Vera,54,281
 Juan Sebastian el Cano 72,Vera,53,203
 Torre Bahia 1,Roquetas de Mar,52,161
+Madrid 8,Pulpi,50,224
 Cortijos del Sotillo E1-1,Nijar,49,302
-Madrid 8,Pulpi,49,218
 Ciudad de Alicante 1,Vera,48,239
 Del Generalife 2,Vera,48,223
 Clara Campoamor 7,Mojacar,47,241
 Tortuga Boba 5,Vera,46,158
-Del Mediterraneo 409,Mojacar,46,271
+Del Mediterraneo 409,Mojacar,45,265
 Playa Paraiso 1,Roquetas de Mar,44,161
 Islas Canarias 9,Vera,43,200
 Ciudad de Cadiz 9,Roquetas de Mar,43,230
@@ -62,7 +62,7 @@ Noria 39,Nijar,26,140
 Costa Levante 1,Mojacar,26,137
 La Giralda 2,Vera,26,121
 Monaco 1,Roquetas de Mar,26,121
-Tirreno 10,Pulpi,26,115
+Tirreno 10,Pulpi,26,117
 Americo Vespucio 11,Roquetas de Mar,26,88
 Cabina 16,"Ejido, el",26,116
 Atalayones 8,Mojacar,25,122
@@ -121,8 +121,8 @@ Alegria 7,Mojacar,16,78
 Ciudad de Murcia 4,Vera,16,94
 De las Gaviotas 20,Roquetas de Mar,16,69
 Quilla 4,Nijar,16,71
-Mirafondo 18,"Ejido, el",16,66
 Bergantin 14,Vera,16,76
+Mirafondo 18,"Ejido, el",16,66
 De las Gaviotas 49,Roquetas de Mar,16,56
 Alameda 83,Roquetas de Mar,16,72
 Sudamerica 204,Roquetas de Mar,15,72
@@ -171,18 +171,17 @@ Carlos Iii 432,Roquetas de Mar,13,73
 De las Gaviotas 49,Roquetas de Mar,13,47
 Nuñez de Balboa 8,Vera,13,49
 Vera Colina 1,Vera,13,48
-De los Castaños 2,Roquetas de Mar,12,56
 Marques de Chavarri 32,Mojacar,12,55
 Sierra Almagrera 4,Vera,12,56
 Del Secano 49,Cuevas del Almanzora,12,48
 Lisboa 4,Pulpi,12,54
 Lerida 2,Vera,12,46
-Ciudad de Tarragona 1,Vera,12,43
 Quesada 22,Almería,12,47
 Sierra Almagro 2,Vera,12,64
 Jose Artes de Arcos 32,Almería,12,45
 Sabinar 34,Roquetas de Mar,12,56
 Mar Azul 131,"Ejido, el",12,58
+De los Castaños 2,Roquetas de Mar,12,56
 Duende 3,Mojacar,11,66
 Lawrence de Arabia 1,Carboneras,11,49
 Del Mediterraneo 227,Mojacar,11,46
@@ -195,6 +194,7 @@ Ancla 40,Nijar,11,53
 Jesus de Perceval 23,Mojacar,11,57
 Calar Alto 1,Vera,11,52
 Sierra de Maria 3,Vera,11,49
+Ciudad de Tarragona 1,Vera,11,41
 Los Castaños 1,Roquetas de Mar,11,52
 Redonda 2,Nijar,11,35
 Punta del Este 1,Roquetas de Mar,11,51
