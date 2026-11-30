@@ -21,10 +21,10 @@
 <text x="284" y="382" font-family="Public Sans,Helvetica,Arial,sans-serif" font-size="20" text-anchor="end" fill="#142036">Palma</text>
 <rect x="300" y="360" width="590.9" height="30" rx="3" fill="#d77a6f"/>
 <text x="900.9" y="382" font-family="Public Sans,Helvetica,Arial,sans-serif" font-size="20" font-weight="700" fill="#142036">35 %</text>
-<text x="284" y="428" font-family="Public Sans,Helvetica,Arial,sans-serif" font-size="20" text-anchor="end" fill="#142036">Sevilla</text>
-<rect x="300" y="406" width="506.5" height="30" rx="3" fill="#d77a6f"/>
-<text x="816.5" y="428" font-family="Public Sans,Helvetica,Arial,sans-serif" font-size="20" font-weight="700" fill="#142036">30 %</text>
-<text x="284" y="474" font-family="Public Sans,Helvetica,Arial,sans-serif" font-size="20" text-anchor="end" fill="#142036">Málaga</text>
+<text x="284" y="428" font-family="Public Sans,Helvetica,Arial,sans-serif" font-size="20" text-anchor="end" fill="#142036">Málaga</text>
+<rect x="300" y="406" width="504.8" height="30" rx="3" fill="#d77a6f"/>
+<text x="814.8" y="428" font-family="Public Sans,Helvetica,Arial,sans-serif" font-size="20" font-weight="700" fill="#142036">29,9 %</text>
+<text x="284" y="474" font-family="Public Sans,Helvetica,Arial,sans-serif" font-size="20" text-anchor="end" fill="#142036">Sevilla</text>
 <rect x="300" y="452" width="504.8" height="30" rx="3" fill="#d77a6f"/>
 <text x="814.8" y="474" font-family="Public Sans,Helvetica,Arial,sans-serif" font-size="20" font-weight="700" fill="#142036">29,9 %</text>
 <text x="284" y="520" font-family="Public Sans,Helvetica,Arial,sans-serif" font-size="20" text-anchor="end" fill="#142036">Bilbao</text>
