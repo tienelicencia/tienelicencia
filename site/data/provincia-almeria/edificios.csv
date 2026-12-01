@@ -8,7 +8,7 @@ Sotavento 2,Vera,100,478
 España 2,Pulpi,88,407
 Pintor Morales 2,Mojacar,87,347
 Mirador de la Marina 2,Mojacar,83,350
-Ciudad de Tarragona 3,Vera,78,300
+Ciudad de Tarragona 3,Vera,77,298
 Tortuga Boba 3,Vera,71,222
 Moro Manco 1,Mojacar,65,312
 Lisboa 2,Pulpi,62,306
@@ -76,11 +76,11 @@ Del Golf 1,Roquetas de Mar,24,118
 Helice 1,Nijar,23,119
 Alamo 1,Nijar,23,118
 Delfin 1,Vera,23,124
-Medina Azahara 1,Vera,23,104
 Ciudad de Cadiz 14,Roquetas de Mar,23,91
 Belgica 8,Mojacar,22,94
 Magallanes 1,Vera,22,123
 Ciudad de Lorca 3,Vera,22,101
+Medina Azahara 1,Vera,22,100
 Tortuga Boba 12,Vera,22,103
 Santa Marta 2,Roquetas de Mar,22,105
 Sierra Nevada 28,Pulpi,22,113
@@ -90,12 +90,12 @@ Joaquin Sabina 10,Carboneras,21,88
 Cañada Julian 10,Vera,21,100
 Olimpiadas 12,Roquetas de Mar,21,91
 Del Mediterraneo 201,Mojacar,20,75
+Glorieta 6,Mojacar,20,64
 Lira 10,Pulpi,20,108
 Canterbury 2,Roquetas de Mar,20,94
 Ancla 1,Vera,19,93
 Nuñez de Balboa 6,Vera,19,90
 Baria 151,Cuevas del Almanzora,19,91
-Glorieta 6,Mojacar,19,62
 Ciudad de Castellon 2,Vera,19,85
 Ciudad de Alicante 2,Vera,19,70
 Alhambra 6,Vera,19,98
@@ -121,6 +121,7 @@ Alegria 7,Mojacar,16,78
 Ciudad de Murcia 4,Vera,16,94
 De las Gaviotas 20,Roquetas de Mar,16,69
 Quilla 4,Nijar,16,71
+Islas Canarias 17,Vera,16,88
 Bergantin 14,Vera,16,76
 Mirafondo 18,"Ejido, el",16,66
 De las Gaviotas 49,Roquetas de Mar,16,56
@@ -131,7 +132,6 @@ Magallanes 7,Vera,15,64
 Monte Mahimon 1,Vera,15,79
 Martinica 11,Nijar,15,61
 Ciudad de Tarragona 1,Vera,15,59
-Islas Canarias 17,Vera,15,83
 Meteosat 60,Pulpi,15,74
 Palo Mayor 14,"Ejido, el",15,53
 Mar Egeo 4,Roquetas de Mar,15,57
@@ -164,10 +164,10 @@ Jesus de Perceval 16,Mojacar,13,55
 Del Mediterraneo 39,Mojacar,13,61
 Costa Levante 1,Mojacar,13,57
 Extremadura 1,Mojacar,13,46
-Reino de España 184,Roquetas de Mar,13,41
 Ciudad de Cadiz 2,Roquetas de Mar,13,66
 Valle del Sol 1,Vera,13,72
 Carlos Iii 432,Roquetas de Mar,13,73
+Reino de España 184,Roquetas de Mar,13,41
 De las Gaviotas 49,Roquetas de Mar,13,47
 Nuñez de Balboa 8,Vera,13,49
 Vera Colina 1,Vera,13,48
@@ -198,7 +198,6 @@ Ciudad de Tarragona 1,Vera,11,41
 Los Castaños 1,Roquetas de Mar,11,52
 Redonda 2,Nijar,11,35
 Punta del Este 1,Roquetas de Mar,11,51
-Turre 1,Garrucha,11,61
 Cibeles 5,Roquetas de Mar,11,33
 Armada Española 29,Roquetas de Mar,11,53
 Nuñez de Balboa 2,Vera,11,46
@@ -232,6 +231,7 @@ Rambla 4,Mojacar,10,36
 Caceres 6,Roquetas de Mar,10,58
 Entremares 1,Roquetas de Mar,10,42
 Avicena 16,Mojacar,10,73
+Turre 1,Garrucha,10,54
 Brasilia 2,Roquetas de Mar,10,39
 La Parata 18,Mojacar,10,56
 Orense 10,Roquetas de Mar,10,57

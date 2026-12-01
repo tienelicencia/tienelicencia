@@ -1,14 +1,14 @@
 ﻿zona,viviendas_turisticas_registradas,plazas,viviendas_catastro,pct_viviendas_turisticas,anuncios_airbnb,anuncios_numero_valido,anuncios_sin_numero,anuncios_numero_fuera_registro,anuncios_licencia_compartida,anuncios_posiblemente_exentos,pct_anuncios_sin_numero_valido,alquiler_eur_m2,subida_alquiler_desde_2015_pct
-Centro Histórico,1750,8389,4657,37.6,1824,1035,491,173,48,43,36.4,12.97,62.6
+Centro Histórico,1750,8389,4657,37.6,1824,1039,491,169,48,43,36.2,12.97,62.6
 La Trinidad,831,3915,9081,9.2,641,393,124,49,16,18,27.0,10.04,72.2
-La Merced,669,3076,1212,55.2,587,328,153,60,10,9,36.3,14.13,102.5
-La Goleta,540,2425,1839,29.4,484,330,103,22,13,9,25.8,10.97,56.6
+La Merced,669,3076,1212,55.2,587,335,153,53,10,9,35.1,14.13,102.5
+La Goleta,540,2425,1839,29.4,484,332,103,20,13,9,25.4,10.97,56.6
 La Victoria,412,1974,1645,25.0,292,173,80,21,6,5,34.6,11.87,74.1
 La Malagueta,405,1846,2965,13.7,253,189,42,6,9,1,19.0,13.07,66.7
 Ensanche Centro,341,1890,2030,16.8,301,178,89,27,2,2,38.5,11.0,84.7
 Cristo de la Epidemia,275,1402,2692,10.2,129,85,26,1,1,1,20.9,10.99,64.1
 El Ejido,254,1168,2472,10.3,227,170,37,4,5,5,18.1,10.12,82.1
-San Felipe Neri,243,1098,711,34.2,201,147,39,5,9,0,21.9,11.52,60.8
+San Felipe Neri,243,1098,711,34.2,201,149,39,3,9,0,20.9,11.52,60.8
 Huelin,241,1285,3934,6.1,173,102,33,12,2,4,26.0,9.11,66.7
 El Palo,231,1310,4320,5.3,126,81,14,20,5,1,27.0,8.56,51.5
 El Molinillo,231,1166,1785,12.9,162,97,42,5,3,4,29.0,10.11,59.9
@@ -199,7 +199,6 @@ Santa Amalia,4,26,407,1.0,2,,,,,,,,
 Sánchez Blanca,4,20,148,2.7,0,,,,,,,,
 Los Molinos,4,30,629,0.6,0,,,,,,,,
 Hacienda Cabello,4,22,1037,0.4,2,,,,,,,,
-Maqueda,4,31,827,0.5,2,,,,,,,,
 San Isidro,3,31,183,1.6,4,,,,,,,,
 El Drago,3,24,210,1.4,0,,,,,,,,
 Peinado Grande,3,16,22,,1,,,,,,,,
@@ -215,6 +214,7 @@ Los Cipreses,3,18,462,0.6,2,,,,,,,,
 Hacienda Miramar,3,20,303,1.0,0,,,,,,,,
 El Chaparral,3,17,485,0.6,0,,,,,,,,
 La Alcubilla,3,18,75,,1,,,,,,,,
+Maqueda,3,27,827,0.4,2,,,,,,,,
 Pol Com Pacífico,3,18,80,,1,,,,,,,,
 Los Ramos,3,20,808,0.4,2,,,,,,,8.82,66.3
 Jardín de Málaga,2,10,1721,0.1,4,,,,,,,7.24,47.5
