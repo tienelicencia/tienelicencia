@@ -1,6 +1,6 @@
 ﻿zona,viviendas_turisticas_registradas,plazas,viviendas_catastro,pct_viviendas_turisticas,anuncios_airbnb,anuncios_numero_valido,anuncios_sin_numero,anuncios_numero_fuera_registro,anuncios_licencia_compartida,anuncios_posiblemente_exentos,pct_anuncios_sin_numero_valido
 Alfalfa,828,3980,3168,26.1,906,580,200,66,21,22,29.4
-Feria,668,2990,3547,18.8,561,339,125,51,18,9,31.4
+Feria,665,2978,3547,18.7,561,339,125,51,18,9,31.4
 Triana Casco Antiguo,628,2912,4225,14.9,519,319,138,37,14,6,33.7
 Arenal,623,3269,2130,29.2,638,397,169,28,6,23,30.9
 Santa Cruz,600,3184,1685,35.6,663,400,170,55,8,14,33.9
@@ -20,7 +20,7 @@ Nervión,120,617,7515,1.6,82,58,10,9,0,3,23.2
 an Roque,120,623,2272,5.3,106,68,25,3,3,2,26.4
 San José Obrero,85,413,4952,1.7,50,37,2,6,2,3,16.0
 La Buhaira,84,444,5922,1.4,58,37,6,3,1,2,15.5
-"Doctor Barraquer, G. Renfe, Policlínico",79,317,2166,3.6,54,43,8,2,0,0,18.5
+"Doctor Barraquer, G. Renfe, Policlínico",78,311,2166,3.6,54,43,8,2,0,0,18.5
 "León XIII, Los Naranjos",65,303,2988,2.2,41,37,0,2,0,2,4.9
 "El Tardón, El Carmen",59,286,3829,1.5,30,20,8,2,0,0,33.3
 "Cruz Roja, Capuchinos",57,296,2828,2.0,56,39,11,6,0,0,30.4
@@ -29,8 +29,8 @@ La Florida,48,267,1573,3.1,65,46,8,2,1,1,15.4
 El Porvenir,47,323,2715,1.7,36,32,4,0,0,0,11.1
 "Colores, Entreparques",44,233,28390,0.2,29,12,6,9,0,2,51.7
 Huerta del Pilar,44,209,2559,1.7,20,20,0,0,0,0,0.0
-La Calzada,43,202,2354,1.8,37,21,8,1,0,4,24.3
-El Cerro,42,218,5855,0.7,26,11,7,0,4,3,26.9
+El Cerro,42,215,5855,0.7,26,11,7,0,4,3,26.9
+La Calzada,42,198,2354,1.8,37,21,8,1,0,4,24.3
 Barrio León,38,224,1423,2.7,16,11,4,0,0,1,25.0
 no asignado,38,143,2931,1.3,24,19,2,1,0,0,12.5
 "Tiro de Línea, Santa Genoveva",35,168,2692,1.3,9,,,,,,
@@ -38,9 +38,9 @@ no asignado,38,143,2931,1.3,24,19,2,1,0,0,12.5
 Ciudad Jardín,30,169,1943,1.5,16,8,3,0,1,2,18.8
 Pio XII,30,133,2511,1.2,20,11,5,0,1,3,25.0
 Huerta de la Salud,29,149,2132,1.4,31,19,7,2,2,1,29.0
-"Sector Sur, La Palmera, Reina Mercedes",27,156,2957,0.9,30,13,8,0,0,7,26.7
 Bellavista,26,145,8711,0.3,25,11,14,0,0,0,56.0
 "San Carlos, Tartessos",26,121,2108,1.2,7,,,,,,
+"Sector Sur, La Palmera, Reina Mercedes",26,151,2957,0.9,30,13,8,0,0,7,26.7
 El Plantinar,25,114,3443,0.7,8,,,,,,
 El Carmen,19,84,749,2.5,7,,,,,,
 San Jerónimo,18,79,5136,0.4,12,,,,,,
@@ -50,7 +50,7 @@ San Pablo A y B,18,75,3700,0.5,8,,,,,,
 "El Cano, Los Bermejales",16,63,5528,0.3,6,,,,,,
 Bami,15,78,2123,0.7,20,17,2,0,0,1,10.0
 "Santa María de Ordas, San Nicolas",15,75,2235,0.7,4,,,,,,
-San Pablo D y E,14,73,3289,0.4,6,,,,,,
+San Pablo D y E,13,67,3289,0.4,6,,,,,,
 Giralda Sur,12,56,1743,0.7,8,,,,,,
 "Pedro Salvador, Las Palmeritas",12,63,1712,0.7,7,,,,,,
 "Begoña, Santa Catalina",11,51,1688,0.7,13,,,,,,

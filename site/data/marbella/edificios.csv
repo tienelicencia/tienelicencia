@@ -48,13 +48,12 @@ Marbella Real 311,Marbella,43,244,267,16.1
 Santiago de Compostela 4,Marbella,43,262,278,15.5
 Las Adelfas 1-2,Marbella,43,264,185,23.2
 Benajarafe 7,Marbella,42,219,176,23.9
-Rio Elba 2,Marbella,42,207,130,32.3
 Los Naranjos de Marbella Fase 6 66,Marbella,42,200,96,43.8
 Los Altos de los Monteros NDUP-F,Marbella,42,265,136,30.9
-Lola Flores 3,Marbella,42,233,109,38.5
 Pedro Antonio de Alarcon 8,Marbella,42,139,156,26.9
 Calvario 8,Marbella,42,154,223,18.8
 La Reserva de Marbella 3,Marbella,42,210,168,25.0
+Rio Elba 2,Marbella,41,201,130,31.5
 Juan Antonio de Torquemada 2,Marbella,40,241,114,35.1
 De las Nereidas 1,Marbella,40,220,98,40.8
 Arriate 3,Marbella,40,212,105,38.1
@@ -68,6 +67,7 @@ Duque de Ahumada 11,Marbella,39,182,157,24.8
 Faisan 158,Marbella,39,221,96,40.6
 Conde Rudi 5,Marbella,39,171,273,14.3
 Aloha Royal 25,Marbella,39,229,91,42.9
+Lola Flores 3,Marbella,38,205,109,34.9
 White Pearl Beach,Marbella,37,185,111,33.3
 Los Naranjos de Marbella Fase Iii,Marbella,37,167,70,52.9
 Duque de Ahumada 9,Marbella,37,133,90,41.1
@@ -198,7 +198,6 @@ Muelle Ribera 1,Marbella,18,82,46,39.1
 Gabriel Garcia Marquez 33,Marbella,18,128,287,6.3
 De los Alisos 15,Marbella,17,125,22,77.3
 Los Alcotanes 18,Marbella,17,101,72,23.6
-Santa Clara Golf 1,Marbella,17,92,64,26.6
 Conde Rudi 61,Marbella,17,106,84,20.2
 Duque de Ahumada 16,Marbella,17,56,63,27.0
 Valeriano Rodriguez,Marbella,17,87,70,24.3
@@ -210,6 +209,7 @@ Ricardo Soriano 47,Marbella,17,87,138,12.3
 Ricardo Soriano 12,Marbella,17,71,91,18.7
 Julio Iglesias 3,Marbella,17,80,84,20.2
 Jardines de la Aldaba 12,Marbella,16,88,50,32.0
+Santa Clara Golf 1,Marbella,16,88,64,25.0
 Los Granados de Cabopino 4,Marbella,16,103,57,28.1
 Aries 14,Marbella,16,74,34,47.1
 Urbanización Real de Zaragoza 8,Marbella,16,119,46,34.8
