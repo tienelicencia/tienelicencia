@@ -1,13 +1,13 @@
 ﻿zona,viviendas_turisticas_registradas,plazas,viviendas_catastro,pct_viviendas_turisticas,anuncios_airbnb,anuncios_numero_valido,anuncios_sin_numero,anuncios_numero_fuera_registro,anuncios_licencia_compartida,anuncios_posiblemente_exentos,pct_anuncios_sin_numero_valido
-Alfalfa,828,3980,3168,26.1,905,579,201,66,21,21,29.5
+Alfalfa,828,3980,3168,26.1,904,579,200,66,21,21,29.4
 Feria,663,2969,3547,18.7,561,339,124,52,18,9,31.4
-Triana Casco Antiguo,628,2912,4225,14.9,519,319,139,36,14,6,33.7
+Triana Casco Antiguo,628,2912,4225,14.9,518,318,139,36,14,6,33.8
 Arenal,623,3269,2130,29.2,636,396,168,28,6,23,30.8
 Santa Cruz,599,3180,1685,35.5,662,400,169,56,8,14,34.0
-San Bartolomé,567,2760,2359,24.0,624,417,144,38,8,4,29.2
+San Bartolomé,567,2760,2359,24.0,625,418,144,38,8,4,29.1
 San Gil,503,2129,3930,12.8,348,235,63,23,8,9,24.7
-"Encarnación, Regina",454,2148,2463,18.4,428,264,100,22,14,15,28.5
-San Vicente,425,2077,3213,13.2,350,223,75,15,9,10,25.7
+"Encarnación, Regina",454,2148,2463,18.4,427,265,98,22,14,15,28.1
+San Vicente,425,2077,3213,13.2,350,223,76,15,9,9,26.0
 Santa Catalina,405,1834,2713,14.9,295,198,61,18,9,4,26.8
 Triana Este,373,1608,7395,5.0,218,134,53,12,6,10,29.8
 San Lorenzo,363,1709,2564,14.2,289,159,104,9,7,5,39.1
@@ -18,12 +18,12 @@ Los Remedios,223,1143,11064,2.0,146,99,34,8,0,2,28.8
 San Bernardo,151,838,1917,7.9,107,70,25,6,0,1,29.0
 Nervión,120,617,7515,1.6,82,58,10,9,0,3,23.2
 an Roque,120,623,2272,5.3,106,68,25,3,3,2,26.4
-San José Obrero,85,413,4952,1.7,50,37,2,6,2,3,16.0
+San José Obrero,85,413,4952,1.7,50,37,3,6,2,2,18.0
 La Buhaira,84,444,5922,1.4,58,37,6,3,1,2,15.5
 "Doctor Barraquer, G. Renfe, Policlínico",78,311,2166,3.6,54,43,8,2,0,0,18.5
 "León XIII, Los Naranjos",65,303,2988,2.2,41,37,0,2,0,2,4.9
 "El Tardón, El Carmen",59,286,3829,1.5,30,20,8,2,0,0,33.3
-"Cruz Roja, Capuchinos",57,296,2828,2.0,56,39,11,6,0,0,30.4
+"Cruz Roja, Capuchinos",57,296,2828,2.0,55,38,11,6,0,0,30.9
 Huerta de Santa Teresa,57,309,3413,1.7,44,20,10,5,0,7,34.1
 La Florida,48,267,1573,3.1,64,45,8,2,1,1,15.6
 El Porvenir,47,323,2715,1.7,36,32,4,0,0,0,11.1
@@ -53,7 +53,7 @@ Bami,15,78,2123,0.7,20,17,2,0,0,1,10.0
 San Pablo D y E,13,67,3289,0.4,6,,,,,,
 Giralda Sur,12,56,1743,0.7,8,,,,,,
 "Pedro Salvador, Las Palmeritas",12,63,1712,0.7,7,,,,,,
-"Begoña, Santa Catalina",11,51,1688,0.7,13,,,,,,
+"Begoña, Santa Catalina",11,51,1688,0.7,12,,,,,,
 Heliópolis,11,80,559,2.0,7,,,,,,
 "La Paz, Las Golondrinas",11,47,1657,0.7,8,,,,,,
 Polígono Sur,11,51,6471,0.2,9,,,,,,

@@ -1,41 +1,44 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 700" width="1200" height="700" role="img">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 746" width="1200" height="746" role="img">
 <title>Anuncios de Airbnb sin número de registro verificable, diciembre de 2026</title>
-<rect width="1200" height="700" fill="#ffffff"/>
+<rect width="1200" height="746" fill="#ffffff"/>
 <text x="40" y="58" font-family="Public Sans,Helvetica,Arial,sans-serif" font-size="30" font-weight="700" fill="#142036">Anuncios de Airbnb sin número de registro verificable</text>
 <text x="40" y="94" font-family="Public Sans,Helvetica,Arial,sans-serif" font-size="20" fill="#5d6779">Grandes ciudades españolas, diciembre de 2026. % de los anuncios analizados.</text>
 <text x="284" y="152" font-family="Public Sans,Helvetica,Arial,sans-serif" font-size="20" text-anchor="end" fill="#142036">Valladolid</text>
 <rect x="300" y="130" width="780.0" height="30" rx="3" fill="#b3261e"/>
-<text x="1090.0" y="152" font-family="Public Sans,Helvetica,Arial,sans-serif" font-size="20" font-weight="700" fill="#142036">46,2 %</text>
+<text x="1090.0" y="152" font-family="Public Sans,Helvetica,Arial,sans-serif" font-size="20" font-weight="700" fill="#142036">45,1 %</text>
 <text x="284" y="198" font-family="Public Sans,Helvetica,Arial,sans-serif" font-size="20" text-anchor="end" fill="#142036">Barcelona</text>
-<rect x="300" y="176" width="680.4" height="30" rx="3" fill="#b3261e"/>
-<text x="990.4" y="198" font-family="Public Sans,Helvetica,Arial,sans-serif" font-size="20" font-weight="700" fill="#142036">40,3 %</text>
+<rect x="300" y="176" width="697.0" height="30" rx="3" fill="#b3261e"/>
+<text x="1007.0" y="198" font-family="Public Sans,Helvetica,Arial,sans-serif" font-size="20" font-weight="700" fill="#142036">40,3 %</text>
 <text x="284" y="244" font-family="Public Sans,Helvetica,Arial,sans-serif" font-size="20" text-anchor="end" fill="#142036">Alicante</text>
-<rect x="300" y="222" width="675.3" height="30" rx="3" fill="#b3261e"/>
-<text x="985.3" y="244" font-family="Public Sans,Helvetica,Arial,sans-serif" font-size="20" font-weight="700" fill="#142036">40 %</text>
+<rect x="300" y="222" width="691.8" height="30" rx="3" fill="#b3261e"/>
+<text x="1001.8" y="244" font-family="Public Sans,Helvetica,Arial,sans-serif" font-size="20" font-weight="700" fill="#142036">40 %</text>
 <text x="284" y="290" font-family="Public Sans,Helvetica,Arial,sans-serif" font-size="20" text-anchor="end" fill="#142036">Valencia</text>
-<rect x="300" y="268" width="668.6" height="30" rx="3" fill="#d77a6f"/>
-<text x="978.6" y="290" font-family="Public Sans,Helvetica,Arial,sans-serif" font-size="20" font-weight="700" fill="#142036">39,6 %</text>
-<text x="284" y="336" font-family="Public Sans,Helvetica,Arial,sans-serif" font-size="20" text-anchor="end" fill="#142036">Zaragoza</text>
-<rect x="300" y="314" width="614.5" height="30" rx="3" fill="#d77a6f"/>
-<text x="924.5" y="336" font-family="Public Sans,Helvetica,Arial,sans-serif" font-size="20" font-weight="700" fill="#142036">36,4 %</text>
-<text x="284" y="382" font-family="Public Sans,Helvetica,Arial,sans-serif" font-size="20" text-anchor="end" fill="#142036">Palma</text>
-<rect x="300" y="360" width="611.2" height="30" rx="3" fill="#d77a6f"/>
-<text x="921.2" y="382" font-family="Public Sans,Helvetica,Arial,sans-serif" font-size="20" font-weight="700" fill="#142036">36,2 %</text>
+<rect x="300" y="268" width="690.1" height="30" rx="3" fill="#d77a6f"/>
+<text x="1000.1" y="290" font-family="Public Sans,Helvetica,Arial,sans-serif" font-size="20" font-weight="700" fill="#142036">39,9 %</text>
+<text x="284" y="336" font-family="Public Sans,Helvetica,Arial,sans-serif" font-size="20" text-anchor="end" fill="#142036">Palma</text>
+<rect x="300" y="314" width="638.2" height="30" rx="3" fill="#d77a6f"/>
+<text x="948.2" y="336" font-family="Public Sans,Helvetica,Arial,sans-serif" font-size="20" font-weight="700" fill="#142036">36,9 %</text>
+<text x="284" y="382" font-family="Public Sans,Helvetica,Arial,sans-serif" font-size="20" text-anchor="end" fill="#142036">Zaragoza</text>
+<rect x="300" y="360" width="620.9" height="30" rx="3" fill="#d77a6f"/>
+<text x="930.9" y="382" font-family="Public Sans,Helvetica,Arial,sans-serif" font-size="20" font-weight="700" fill="#142036">35,9 %</text>
 <text x="284" y="428" font-family="Public Sans,Helvetica,Arial,sans-serif" font-size="20" text-anchor="end" fill="#142036">Sevilla</text>
-<rect x="300" y="406" width="503.1" height="30" rx="3" fill="#d77a6f"/>
-<text x="813.1" y="428" font-family="Public Sans,Helvetica,Arial,sans-serif" font-size="20" font-weight="700" fill="#142036">29,8 %</text>
+<rect x="300" y="406" width="515.4" height="30" rx="3" fill="#d77a6f"/>
+<text x="825.4" y="428" font-family="Public Sans,Helvetica,Arial,sans-serif" font-size="20" font-weight="700" fill="#142036">29,8 %</text>
 <text x="284" y="474" font-family="Public Sans,Helvetica,Arial,sans-serif" font-size="20" text-anchor="end" fill="#142036">Málaga</text>
-<rect x="300" y="452" width="501.4" height="30" rx="3" fill="#d77a6f"/>
-<text x="811.4" y="474" font-family="Public Sans,Helvetica,Arial,sans-serif" font-size="20" font-weight="700" fill="#142036">29,7 %</text>
+<rect x="300" y="452" width="513.7" height="30" rx="3" fill="#d77a6f"/>
+<text x="823.7" y="474" font-family="Public Sans,Helvetica,Arial,sans-serif" font-size="20" font-weight="700" fill="#142036">29,7 %</text>
 <text x="284" y="520" font-family="Public Sans,Helvetica,Arial,sans-serif" font-size="20" text-anchor="end" fill="#142036">Bilbao</text>
-<rect x="300" y="498" width="423.8" height="30" rx="3" fill="#d77a6f"/>
-<text x="733.8" y="520" font-family="Public Sans,Helvetica,Arial,sans-serif" font-size="20" font-weight="700" fill="#142036">25,1 %</text>
+<rect x="300" y="498" width="437.6" height="30" rx="3" fill="#d77a6f"/>
+<text x="747.6" y="520" font-family="Public Sans,Helvetica,Arial,sans-serif" font-size="20" font-weight="700" fill="#142036">25,3 %</text>
 <text x="284" y="566" font-family="Public Sans,Helvetica,Arial,sans-serif" font-size="20" text-anchor="end" fill="#142036">Córdoba</text>
-<rect x="300" y="544" width="341.0" height="30" rx="3" fill="#d77a6f"/>
-<text x="651.0" y="566" font-family="Public Sans,Helvetica,Arial,sans-serif" font-size="20" font-weight="700" fill="#142036">20,2 %</text>
+<rect x="300" y="544" width="351.1" height="30" rx="3" fill="#d77a6f"/>
+<text x="661.1" y="566" font-family="Public Sans,Helvetica,Arial,sans-serif" font-size="20" font-weight="700" fill="#142036">20,3 %</text>
 <text x="284" y="612" font-family="Public Sans,Helvetica,Arial,sans-serif" font-size="20" text-anchor="end" fill="#142036">Las Palmas de Gran Canaria</text>
-<rect x="300" y="590" width="312.3" height="30" rx="3" fill="#d77a6f"/>
-<text x="622.3" y="612" font-family="Public Sans,Helvetica,Arial,sans-serif" font-size="20" font-weight="700" fill="#142036">18,5 %</text>
-<text x="40" y="648" font-family="Public Sans,Helvetica,Arial,sans-serif" font-size="16" fill="#5d6779">Fuente: tienelicencia.com/ranking, a partir de los registros oficiales de turismo e Inside Airbnb. Datos al 4 de diciembre de 2026.</text>
-<text x="40" y="672" font-family="Public Sans,Helvetica,Arial,sans-serif" font-size="16" fill="#5d6779">No mostrar un número válido no demuestra que la vivienda no tenga licencia. Sin Madrid: allí mostrarlo no es obligatorio.</text>
+<rect x="300" y="590" width="287.1" height="30" rx="3" fill="#d77a6f"/>
+<text x="597.1" y="612" font-family="Public Sans,Helvetica,Arial,sans-serif" font-size="20" font-weight="700" fill="#142036">16,6 %</text>
+<text x="284" y="658" font-family="Public Sans,Helvetica,Arial,sans-serif" font-size="20" text-anchor="end" fill="#142036">Murcia</text>
+<rect x="300" y="636" width="254.2" height="30" rx="3" fill="#d77a6f"/>
+<text x="564.2" y="658" font-family="Public Sans,Helvetica,Arial,sans-serif" font-size="20" font-weight="700" fill="#142036">14,7 %</text>
+<text x="40" y="694" font-family="Public Sans,Helvetica,Arial,sans-serif" font-size="16" fill="#5d6779">Fuente: tienelicencia.com/ranking, a partir de los registros oficiales de turismo e Inside Airbnb. Datos al 4 de diciembre de 2026.</text>
+<text x="40" y="718" font-family="Public Sans,Helvetica,Arial,sans-serif" font-size="16" fill="#5d6779">No mostrar un número válido no demuestra que la vivienda no tenga licencia. Sin Madrid: allí mostrarlo no es obligatorio.</text>
 </svg>
