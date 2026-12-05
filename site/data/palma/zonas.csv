@@ -1,6 +1,6 @@
 ﻿zona,viviendas_catastro,anuncios_airbnb,anuncios_numero_valido,anuncios_sin_numero,anuncios_numero_fuera_registro,anuncios_licencia_compartida,anuncios_posiblemente_exentos,pct_anuncios_sin_numero_valido
 La Llotja,1100,52,14,25,3,0,10,53.8
-El Sindicat,2370,50,12,21,1,0,16,44.0
+El Sindicat,2370,50,12,23,1,0,14,48.0
 Les Meravelles,2595,47,21,15,1,5,5,34.0
 L'Arenal,3380,40,11,18,8,0,2,65.0
 Can Pastilla,3122,39,15,13,5,0,5,46.2
@@ -11,7 +11,7 @@ El Terreno,3324,25,14,4,1,0,6,20.0
 Gènova,920,25,21,1,1,0,2,8.0
 El Pil·larí,792,24,8,14,2,0,0,66.7
 La Casa Blanca,413,24,10,6,6,0,0,50.0
-Santa Catalina,4190,23,5,7,0,0,11,30.4
+Santa Catalina,4190,23,5,8,0,0,10,34.8
 Sant Nicolau,991,22,4,10,1,0,7,50.0
 El Molinar,4329,21,15,2,0,0,4,9.5
 Cala Major,3092,20,4,5,0,0,11,25.0
