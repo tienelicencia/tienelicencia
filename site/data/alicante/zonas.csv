@@ -1,9 +1,9 @@
 ﻿zona,viviendas_turisticas_registradas,plazas,viviendas_catastro,pct_viviendas_turisticas,anuncios_airbnb,anuncios_por_100_viviendas,anuncios_revisados_muestra,pct_anuncios_sin_numero_valido
-Casco Antiguo - Santa Cruz - Ayuntamiento,613,2234,2251,27.2,151,6.7,151,38.4
+Casco Antiguo - Santa Cruz - Ayuntamiento,613,2234,2251,27.2,151,6.7,151,39.1
 Playa de San Juan,408,1654,22027,1.9,22,0.1,22,
 Ensanche Diputacion,300,1078,9614,3.1,92,1.0,92,46.7
-Centro,281,1246,4542,6.2,111,2.4,111,50.5
-Mercado,262,1261,5663,4.6,64,1.1,64,53.1
+Centro,281,1246,4542,6.2,111,2.4,111,52.3
+Mercado,262,1261,5663,4.6,64,1.1,64,54.7
 Carolinas Bajas,199,833,5414,3.7,58,1.1,58,55.2
 Albufereta,140,595,6581,2.1,29,0.4,29,
 Cabo de las Huertas,130,698,9667,1.3,9,0.1,9,
@@ -20,7 +20,7 @@ Los Angeles,12,73,5139,0.2,23,0.4,23,
 Poligono San Blas,12,60,5261,0.2,5,0.1,5,
 Virgen del Remedio,10,43,6835,0.1,7,0.1,7,
 Altozano - Conde Lumiares,9,47,4780,0.2,10,0.2,10,
-Disperso Partidas,8,66,4700,0.2,7,0.1,6,
+Disperso Partidas,8,66,4700,0.2,7,0.1,7,
 Villafranqueza - Santa Faz,6,45,2572,0.2,1,0.0,1,
 Alipark,5,18,1656,0.3,12,0.7,12,
 Lo Morant - San Nicolas de Bari,5,23,2876,0.2,3,0.1,3,
