@@ -1,23 +1,23 @@
 ﻿zona,viviendas_turisticas_registradas,plazas,viviendas_catastro,pct_viviendas_turisticas,anuncios_airbnb,anuncios_numero_valido,anuncios_sin_numero,anuncios_numero_fuera_registro,anuncios_licencia_compartida,anuncios_posiblemente_exentos,pct_anuncios_sin_numero_valido
-Alfalfa,828,3980,3168,26.1,903,579,200,66,21,20,29.5
-Feria,663,2969,3547,18.7,560,337,125,52,18,9,31.6
+Alfalfa,828,3980,3168,26.1,902,577,202,66,21,19,29.7
+Feria,663,2969,3547,18.7,561,337,126,52,18,9,31.7
 Triana Casco Antiguo,628,2912,4225,14.9,517,318,138,36,14,6,33.7
 Arenal,623,3269,2130,29.2,636,396,168,28,6,23,30.8
-Santa Cruz,599,3180,1685,35.5,661,400,171,56,8,12,34.3
-San Bartolomé,567,2760,2359,24.0,623,418,143,37,8,4,28.9
+Santa Cruz,599,3180,1685,35.5,660,399,171,56,8,12,34.4
+San Bartolomé,567,2760,2359,24.0,622,418,142,37,8,4,28.8
 San Gil,503,2129,3930,12.8,345,234,62,23,8,9,24.6
-"Encarnación, Regina",454,2148,2463,18.4,423,261,98,22,14,15,28.4
+"Encarnación, Regina",454,2148,2463,18.4,423,262,97,22,14,15,28.1
 San Vicente,425,2077,3213,13.2,349,223,75,15,9,9,25.8
 Santa Catalina,405,1834,2713,14.9,295,199,60,18,9,4,26.4
 Triana Este,373,1608,7395,5.0,218,133,54,12,6,10,30.3
-San Lorenzo,363,1709,2564,14.2,289,158,105,9,7,5,39.4
+San Lorenzo,363,1709,2564,14.2,289,159,104,9,7,5,39.1
 San Julián,314,1361,3182,9.9,227,147,49,6,7,6,24.2
-Museo,268,1424,3044,8.8,292,146,110,19,2,7,44.2
-Triana Oeste,262,1208,8164,3.2,164,90,48,8,2,5,34.1
+Museo,268,1424,3044,8.8,292,146,111,18,2,7,44.2
+Triana Oeste,262,1208,8164,3.2,163,90,47,8,2,5,33.7
 Los Remedios,223,1143,11064,2.0,146,99,34,8,0,2,28.8
 San Bernardo,151,838,1917,7.9,107,70,25,6,0,1,29.0
 Nervión,120,617,7515,1.6,82,58,10,9,0,3,23.2
-an Roque,120,623,2272,5.3,106,68,25,3,3,2,26.4
+an Roque,120,623,2272,5.3,106,69,24,3,3,2,25.5
 San José Obrero,85,413,4952,1.7,50,37,3,6,2,2,18.0
 La Buhaira,84,444,5922,1.4,58,37,6,3,1,2,15.5
 "Doctor Barraquer, G. Renfe, Policlínico",78,311,2166,3.6,54,43,8,2,0,0,18.5
@@ -56,9 +56,9 @@ Giralda Sur,12,56,1743,0.7,8,,,,,,
 "Begoña, Santa Catalina",11,51,1688,0.7,12,,,,,,
 Heliópolis,11,80,559,2.0,7,,,,,,
 "La Paz, Las Golondrinas",11,47,1657,0.7,8,,,,,,
-Polígono Sur,11,51,6471,0.2,9,,,,,,
+Polígono Sur,11,51,6471,0.2,8,,,,,,
 "Hermandades, La Carrasca",10,43,2374,0.4,9,,,,,,
-Palmete,10,71,6679,0.1,5,,,,,,
+Palmete,10,71,6679,0.1,4,,,,,,
 Bda. Pino Montano,9,35,12737,0.1,6,,,,,,
 "La Palmilla, Doctor Marañón",9,35,930,1.0,6,,,,,,
 Las Huertas,9,50,1916,0.5,3,,,,,,
@@ -81,7 +81,7 @@ Campos de Soria,5,30,1440,0.3,3,,,,,,
 "Los Príncipes, La Fontanilla",5,21,2413,0.2,3,,,,,,
 Pino Flores,5,26,1224,0.4,10,,,,,,
 Consolación,4,16,2303,0.2,5,,,,,,
-El Rocío,4,24,927,0.4,4,,,,,,
+El Rocío,4,24,927,0.4,3,,,,,,
 La Oliva,4,14,2412,0.2,1,,,,,,
 La Plata,4,21,5408,0.1,8,,,,,,
 "Las Naciones, Parque Atlántico, Las Dalias",4,12,1463,0.3,1,,,,,,
