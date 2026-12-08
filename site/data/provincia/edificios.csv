@@ -24,8 +24,8 @@ Torrealmadena 1,Benalmadena,123,402,232,53.0
 Mar de Alboran 70,Mijas,113,696,200,56.5
 Hoyo 1,Torremolinos,112,374,621,18.0
 Aloha Hill Club 37,Marbella,107,553,141,75.9
+La Hacienda del Señorio de Cifuentes BAJO - 4,Benahavis,107,523,262,40.8
 Lila 2,Marbella,106,553,340,31.2
-La Hacienda del Señorio de Cifuentes BAJO - 4,Benahavis,106,518,262,40.5
 Lamo de Espinosa 10,Fuengirola,105,376,422,24.9
 De los Manantiales 24,Torremolinos,105,327,649,16.2
 Algaida 1,Mijas,104,403,223,46.6
@@ -67,10 +67,10 @@ Mar Cantabrico 1,Mijas,77,409,218,35.3
 Parque Botanico 50,Benahavis,76,379,225,33.8
 Coto Real Duquesa Ii 2,Manilva,76,402,213,35.7
 Adelfas 13,Marbella,76,417,137,55.5
+Cuesta Correa 1,Marbella,75,244,254,29.5
 Las Naciones 4,Benalmadena,75,243,302,24.8
 Periana 3,Mijas,75,383,140,53.6
 Luis Vives 3,Benalmadena,74,274,241,30.7
-Cuesta Correa 1,Marbella,74,241,254,29.1
 Principe Salman 6,Marbella,74,382,297,24.9
 Cartajima 10,Mijas,72,364,238,30.3
 Los Altos de los Monteros 14,Marbella,72,362,169,42.6
@@ -868,6 +868,7 @@ Fuengirola 1,Mijas,18,102,84,21.4
 Gabriel Garcia Marquez 33,Marbella,18,128,287,6.3
 Antonio Machado 2,Casares,18,95,58,31.0
 8 de Marzo 35,Fuengirola,18,90,,
+Zenobia Camprubi 4,Casares,18,93,47,38.3
 Las Encinas 2,Fuengirola,17,87,90,18.9
 Venus 1,Estepona,17,97,66,25.8
 Velez Malaga 20,Nerja,17,84,29,58.6
@@ -941,7 +942,6 @@ Juan Xxiii 4,Málaga,17,75,44,38.6
 Ribera del Guadiana 2,Estepona,17,137,47,36.2
 Pensamiento 54,Fuengirola,17,103,71,23.9
 Alicia 8,Fuengirola,17,82,,
-Zenobia Camprubi 4,Casares,17,87,47,36.2
 Lecorbousier 4,Benalmadena,16,61,54,29.6
 Cipres 1,Torrox,16,76,56,28.6
 Manuel Altolaguirre 39,Rincon de la Victoria,16,77,186,8.6
@@ -1488,6 +1488,7 @@ Torrox 6,Rincon de la Victoria,12,42,130,9.2
 Dingo 2,Mijas,12,86,36,33.3
 Tejarejo C3-20,Competa,12,58,31,38.7
 Mar de Alboran 3,Mijas,12,65,69,17.4
+Begoña 5,Fuengirola,12,73,60,20.0
 Los Altos de los Monteros,Marbella,12,63,73,16.4
 Ferrandiz 29,Málaga,11,46,41,26.8
 Rotary Internacional 7,Marbella,11,56,46,23.9
@@ -1630,7 +1631,6 @@ Guaras 3,Mijas,11,72,21,52.4
 Diego de Velazquez 7,Marbella,11,57,58,19.0
 Praga 1,Málaga,11,40,95,11.6
 Ramos Carrion 64,Málaga,11,75,10,110.0
-Begoña 5,Fuengirola,11,67,60,18.3
 Solanum 30B,Marbella,11,61,48,22.9
 Tore Tore 32,Velez-Malaga,10,49,44,22.7
 Almuñecar 2,Nerja,10,49,20,50.0
