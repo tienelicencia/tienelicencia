@@ -1,6 +1,6 @@
 ﻿zona,viviendas_turisticas_registradas,plazas,viviendas_catastro,pct_viviendas_turisticas,anuncios_airbnb,anuncios_numero_valido,anuncios_sin_numero,anuncios_numero_fuera_registro,anuncios_licencia_compartida,anuncios_posiblemente_exentos,pct_anuncios_sin_numero_valido
-Casco Viejo,212,871,4071,5.2,292,222,44,7,6,11,17.5
-Abando,194,904,12426,1.6,194,128,47,9,3,3,28.9
+Casco Viejo,212,871,4071,5.2,292,222,45,7,6,10,17.8
+Abando,194,904,12426,1.6,194,129,46,9,3,3,28.4
 Indautxu,110,511,13105,0.8,115,89,16,7,0,2,20.0
 San Francisco,87,332,2852,3.1,72,57,11,2,2,0,18.1
 Uribarri,67,220,6299,1.1,77,53,16,2,3,2,23.4
@@ -20,7 +20,7 @@ Begoña,19,84,2192,0.9,13,,,,,,
 Olabeaga,19,62,750,2.5,9,,,,,,
 Zurbaran,17,62,4560,0.4,23,13,7,1,2,0,34.8
 La Peña,14,39,2491,0.6,10,,,,,,
-San Ignacio,12,46,5432,0.2,13,,,,,,
+San Ignacio,12,46,5432,0.2,12,,,,,,
 Ibarrekolanda,11,50,4920,0.2,10,,,,,,
 Errekaldeberri,10,34,7148,0.1,23,9,14,0,0,0,60.9
 Miribilla,7,30,3973,0.2,9,,,,,,

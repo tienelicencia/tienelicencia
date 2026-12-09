@@ -1,9 +1,9 @@
 ﻿zona,viviendas_catastro,anuncios_airbnb,anuncios_numero_valido,anuncios_sin_numero,anuncios_numero_fuera_registro,anuncios_licencia_compartida,anuncios_posiblemente_exentos,pct_anuncios_sin_numero_valido
 La Llotja,1100,52,14,25,3,0,10,53.8
 El Sindicat,2370,50,12,25,1,0,12,52.0
-Les Meravelles,2595,47,21,15,1,5,5,34.0
+Les Meravelles,2595,47,20,16,1,5,5,36.2
 L'Arenal,3380,40,11,18,8,0,2,65.0
-Can Pastilla,3122,39,15,14,5,0,4,48.7
+Can Pastilla,3122,38,14,14,5,0,4,50.0
 Son Armadams,3803,32,5,18,2,0,7,62.5
 Camp d'en Serralta,5549,30,8,12,1,0,8,43.3
 Cort,874,26,5,8,3,0,10,42.3
@@ -12,7 +12,7 @@ Gènova,920,25,21,1,1,0,2,8.0
 El Pil·larí,792,24,8,14,2,0,0,66.7
 La Casa Blanca,413,24,10,6,6,0,0,50.0
 Santa Catalina,4190,23,5,9,0,0,9,39.1
-Sant Nicolau,991,22,4,11,1,0,6,54.5
+Sant Nicolau,991,22,4,12,1,0,5,59.1
 El Molinar,4329,21,15,3,0,0,3,14.3
 Cala Major,3092,20,4,7,0,0,9,35.0
 Sant Jaume,763,20,3,5,9,0,3,70.0
@@ -20,7 +20,7 @@ La Bonanova,1332,19,8,6,1,0,4,36.8
 La Missió,916,19,5,9,1,0,4,52.6
 Sant Agustí,2672,19,11,2,1,1,4,15.8
 Foners,6549,18,3,2,7,0,6,50.0
-El Coll d'en Rabassa,4788,17,8,4,2,0,3,35.3
+El Coll d'en Rabassa,4788,17,8,5,2,0,2,41.2
 L'Aranjassa,381,16,5,0,7,2,0,43.8
 Son Sardina,1036,16,10,0,1,4,1,6.2
 Sant Jordi,1332,15,7,0,1,2,1,6.7
