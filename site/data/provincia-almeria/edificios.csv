@@ -28,9 +28,9 @@ Tortuga Boba 5,Vera,46,158
 Del Mediterraneo 409,Mojacar,45,265
 Islas Canarias 9,Vera,43,200
 Ciudad de Cadiz 9,Roquetas de Mar,43,230
-Playa Paraiso 1,Roquetas de Mar,43,157
 Del Mulhacen 1,Vera,43,218
 Viena 2,Pulpi,42,199
+Playa Paraiso 1,Roquetas de Mar,42,153
 Juan Sebastian el Cano 72,Vera,40,147
 Nuñez de Balboa 2,Vera,38,172
 Del Mar 9,Mojacar,37,182
@@ -167,7 +167,6 @@ Extremadura 1,Mojacar,13,46
 Ciudad de Cadiz 2,Roquetas de Mar,13,66
 Valle del Sol 1,Vera,13,72
 Carlos Iii 432,Roquetas de Mar,13,73
-Reino de España 184,Roquetas de Mar,13,41
 De las Gaviotas 49,Roquetas de Mar,13,47
 Nuñez de Balboa 8,Vera,13,49
 Vera Colina 1,Vera,13,48
@@ -181,6 +180,7 @@ Sierra Almagro 2,Vera,12,64
 Jose Artes de Arcos 32,Almería,12,45
 Sabinar 34,Roquetas de Mar,12,56
 Mar Azul 131,"Ejido, el",12,58
+Reino de España 184,Roquetas de Mar,12,37
 De los Castaños 2,Roquetas de Mar,12,56
 Duende 3,Mojacar,11,66
 Lawrence de Arabia 1,Carboneras,11,49
@@ -190,7 +190,6 @@ Palomares 24,Vera,11,73
 Del Mediterraneo 159,Mojacar,11,41
 Islas Canarias 1,Vera,11,48
 Cala Chica 2,Nijar,11,46
-Ancla 40,Nijar,11,53
 Jesus de Perceval 23,Mojacar,11,57
 Calar Alto 1,Vera,11,52
 Sierra de Maria 3,Vera,11,49
@@ -209,7 +208,6 @@ El Pocico 1,Roquetas de Mar,11,49
 Puerto Rey 2,Vera,11,51
 Alameda 61,Roquetas de Mar,11,41
 De los Motores 110,Roquetas de Mar,11,43
-Yate 4,Roquetas de Mar,11,47
 Las Rosas 28,Nijar,11,65
 Nuñez de Balboa 8,Vera,10,39
 Murillo 18,Mojacar,10,40
@@ -227,12 +225,12 @@ Roncaores 1,Carboneras,10,49
 Ronda de San José 46,Nijar,10,40
 Puerto Rey 19,Vera,10,52
 Cerro Negro 2,Nijar,10,46
+Ancla 40,Nijar,10,47
 Rambla 4,Mojacar,10,36
 Caceres 6,Roquetas de Mar,10,58
 Entremares 1,Roquetas de Mar,10,42
 Avicena 16,Mojacar,10,73
 Turre 1,Garrucha,10,54
-Brasilia 2,Roquetas de Mar,10,39
 La Parata 18,Mojacar,10,56
 Orense 10,Roquetas de Mar,10,57
 Fielato 21,Carboneras,10,48
@@ -244,6 +242,7 @@ Nino Bravo 54,Roquetas de Mar,10,45
 Nuñez de Balboa 4,Vera,10,37
 El Plomo 15,Nijar,10,45
 Mariano Hernandez 54,Roquetas de Mar,10,36
+Yate 4,Roquetas de Mar,10,45
 Quesada 17,Almería,10,53
 Las Rosas 13,Nijar,10,62
 Carlos Iii 141,Roquetas de Mar,10,54
