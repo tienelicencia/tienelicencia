@@ -1,20 +1,20 @@
 ﻿zona,viviendas_turisticas_registradas,plazas,viviendas_catastro,pct_viviendas_turisticas,pct_viviendas_anunciadas_ine
-Marbella,15785,92172,100796,15.7,6.97
-Málaga,12596,64013,261269,4.8,3.17
-Mijas,10648,59231,64543,16.5,7.2
-Benalmadena,8703,41462,49793,17.5,7.26
-Estepona,8289,45741,52409,15.8,6.68
-Fuengirola,6381,32148,51269,12.4,5.94
-Torremolinos,5564,24520,45084,12.3,6.34
+Marbella,15788,92184,100796,15.7,6.97
+Málaga,12594,64004,261269,4.8,3.17
+Mijas,10650,59240,64543,16.5,7.2
+Benalmadena,8703,41459,49793,17.5,7.26
+Estepona,8288,45738,52409,15.8,6.68
+Fuengirola,6386,32176,51269,12.5,5.94
+Torremolinos,5559,24499,45084,12.3,6.34
 Nerja,4416,20840,16692,26.5,16.43
 Manilva,2857,15145,18117,15.8,6.92
 Velez-Malaga,2326,12404,49190,4.7,2.25
 Benahavis,2262,14375,9888,22.9,9.03
-Torrox,2007,9216,19460,10.3,6.26
+Torrox,2006,9208,19460,10.3,6.26
 Casares,1564,8409,8344,18.7,9.28
-Rincon de la Victoria,1394,7844,27531,5.1,2.38
-Ronda,722,3778,17019,4.2,3.16
-Ojen,498,2739,3581,13.9,5.37
+Rincon de la Victoria,1393,7840,27531,5.1,2.38
+Ronda,722,3780,17019,4.2,3.16
+Ojen,497,2733,3581,13.9,5.37
 Alhaurin de la Torre,464,3474,16222,2.9,1.45
 Algarrobo,369,1639,5762,6.4,3.55
 Frigiliana,305,1485,3072,9.9,13.45
@@ -55,9 +55,9 @@ Arenas,14,80,787,1.8,5.09
 Valle de Abdalajis,14,77,1211,1.2,1.85
 Riogordo,11,80,1456,0.8,1.14
 Carratraca,10,67,449,2.2,1.33
+Sierra de Yeguas,10,75,1748,0.6,0.53
 "Borge, el",10,51,,,2.0
 Cuevas del Becerro,10,60,1047,1.0,1.03
-Sierra de Yeguas,9,71,1748,0.5,0.53
 Totalan,9,45,375,2.4,1.35
 Colmenar,9,69,1671,0.5,0.63
 Montecorto,9,66,371,2.4,4.32

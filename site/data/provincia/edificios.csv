@@ -10,7 +10,7 @@ Castillo del Ingles 11,Torremolinos,176,565,399,44.1
 Gamonal 2,Benalmadena,174,569,398,43.7
 La Colina 10,Torremolinos,162,558,552,29.3
 Camilo Jose Cela 1,Marbella,161,660,332,48.5
-Gamonal 6,Benalmadena,158,479,417,37.9
+Gamonal 6,Benalmadena,159,480,417,38.1
 Marina de la Duquesa 131,Manilva,158,800,405,39.0
 Tranco 4,Mijas,155,767,139,111.5
 Cartajima 20,Mijas,152,698,392,38.8
@@ -64,10 +64,10 @@ Adelfas 13,Marbella,78,410,150,52.0
 Muelle Ribera 2,Marbella,78,428,129,60.5
 "Duquesa Suites, Golf & Gardens 421",Manilva,78,367,235,33.2
 Mar Cantabrico 1,Mijas,77,409,218,35.3
+Cuesta Correa 1,Marbella,77,248,254,30.3
 Parque Botanico 50,Benahavis,76,379,225,33.8
 Coto Real Duquesa Ii 2,Manilva,76,402,213,35.7
 Adelfas 13,Marbella,76,417,137,55.5
-Cuesta Correa 1,Marbella,75,244,254,29.5
 Las Naciones 4,Benalmadena,75,243,302,24.8
 Periana 3,Mijas,75,383,140,53.6
 Luis Vives 3,Benalmadena,74,274,241,30.7
@@ -108,10 +108,10 @@ Julio Iglesias V-X,Marbella,57,251,144,39.6
 Alcantara 2,Mijas,57,197,199,28.6
 La Cruz 52,Torremolinos,57,185,342,16.7
 Oasis 325 10,Estepona,57,319,124,46.0
+Fuengirola 10,Fuengirola,57,328,160,35.6
 Dominion Beach 9,Estepona,56,311,210,26.7
 Jardines de Don Carlos 4,Marbella,56,329,127,44.1
 Almendro 4,Manilva,56,323,273,20.5
-Fuengirola 10,Fuengirola,56,322,160,35.0
 Flamingos 164,Benahavis,55,280,138,39.9
 De la Paz 10,Manilva,55,267,188,29.3
 Miguel Delibes 18,Marbella,55,283,357,15.4
@@ -145,13 +145,13 @@ Oliva 4,Casares,49,259,104,47.1
 Camino del Reloj 23,Estepona,49,276,88,55.7
 Maritimo Rey de España 35,Fuengirola,48,181,95,50.5
 Hacienda Casares 4,Casares,48,261,369,13.0
-Eduardo Aguilera Romero 12,Torremolinos,48,149,320,15.0
 Marbellamar 1,Marbella,48,430,117,41.0
 Topacio de Riviera 4,Mijas,48,237,154,31.2
 Pinar de Calypso 3,Mijas,48,175,160,30.0
 Arbolete 1,Mijas,47,287,232,20.3
 Del Sol 18,Benalmadena,47,216,220,21.4
 Jose Manuel Caballero Bonald 5,Marbella,47,257,136,34.6
+Eduardo Aguilera Romero 12,Torremolinos,47,145,320,14.7
 Alhamar 4,Mijas,47,140,137,34.3
 Paula 2,Fuengirola,47,254,103,45.6
 San Patricio de Cala Golf 8,Mijas,47,252,105,44.8
@@ -200,7 +200,6 @@ Calvario 8,Marbella,42,154,223,18.8
 La Reserva de Marbella 3,Marbella,42,210,168,25.0
 Margarita Salas 1,Fuengirola,42,222,82,51.2
 Cala A Entrerrios 6,Mijas,42,224,79,53.2
-Ronda del Golf Este 17,Benalmadena,41,168,161,25.5
 Terrazas de Costalita 2,Estepona,41,206,130,31.5
 Rio Elba 2,Marbella,41,201,130,31.5
 Garcia Peñalver 1,Torrox,41,129,203,20.2
@@ -209,14 +208,15 @@ De las Nereidas 1,Marbella,41,222,98,41.8
 La Fragata 2,Benalmadena,41,210,57,71.9
 Ramon y Cajal 12,Marbella,41,240,187,21.9
 Jacinto Benavente 7,Fuengirola,41,165,95,43.2
+Juan Antonio de Torquemada 2,Marbella,41,244,130,31.5
 Tubalitas 1,Manilva,41,251,80,51.2
 Copa Ryder 22,Estepona,41,223,132,31.1
 Begoña 3,Fuengirola,41,208,76,53.9
+Ronda del Golf Este 17,Benalmadena,40,164,161,24.8
 Arriate 3,Marbella,40,212,105,38.1
 Polarsol 4,Mijas,40,196,74,54.1
 Sidney 63,Estepona,40,141,319,12.5
 Ashmawi 1,Marbella,40,231,248,16.1
-Juan Antonio de Torquemada 2,Marbella,40,236,130,30.8
 Aloha Royal 25,Marbella,40,229,91,44.0
 Duquesa Fairways 18,Manilva,40,216,201,19.9
 Alcazaba Lagoon 4,Casares,40,209,78,51.3
@@ -349,13 +349,13 @@ Jabea 1,Benalmadena,31,110,106,29.2
 La Ladera 44,Fuengirola,31,183,84,36.9
 De Fuengirola 5,Fuengirola,31,177,127,24.4
 Del Arte 61,Estepona,31,160,54,57.4
-Del Carmen 33,Estepona,30,133,104,28.8
 Golf de Riviera 2,Mijas,30,137,47,63.8
 Lomas del Marques 45,Benahavis,30,158,107,28.0
 Hacienda Elviria 27,Marbella,30,167,238,12.6
 Sirio 21,Marbella,30,227,113,26.5
 Casares del Sol 3,Casares,30,136,114,26.3
 Belgica 4,Mijas,30,147,87,34.5
+Salvador Allende 50,Torremolinos,30,112,56,53.6
 Camilo Jose Cela 9,Marbella,30,95,84,35.7
 Europa 4,Torrox,30,113,157,19.1
 Casares Green 55,Casares,30,173,124,24.2
@@ -364,6 +364,7 @@ Flor de Sauco 10,Estepona,30,183,95,31.6
 Federico Garcia Lorca 6,Benalmadena,29,119,79,36.7
 Del Sol 141,Benalmadena,29,129,59,49.2
 Piscis 2,Benalmadena,29,104,133,21.8
+Del Carmen 33,Estepona,29,130,104,27.9
 Puerto Paraiso 2,Estepona,29,125,76,38.2
 Malaga 1,Fuengirola,29,83,135,21.5
 Pueblo los Monteros 10,Marbella,29,157,142,20.4
@@ -377,7 +378,6 @@ America 4,Torrox,29,99,151,19.2
 Monte Alto 22,Mijas,29,179,72,40.3
 Reina Sofia 49,Estepona,29,148,109,26.6
 Lola Flores 3,Marbella,29,142,109,26.6
-Salvador Allende 50,Torremolinos,29,108,56,51.8
 Helios 10,Benalmadena,29,134,667,4.3
 Onice 6,Mijas,29,139,141,20.6
 Clara Campoamor 6,Ojen,29,148,105,27.6
@@ -854,7 +854,6 @@ Pablo Casals 4,Marbella,18,68,52,34.6
 Marques de Ivanrey 1,Marbella,18,59,41,43.9
 Montaño 11,Málaga,18,84,17,105.9
 Elviria Hills 822,Marbella,18,108,62,29.0
-Carlota Alessandri 83,Torremolinos,18,67,74,24.3
 Virgen de la Candelaria 22,Rincon de la Victoria,18,91,59,30.5
 Fuentes del Rodeo 225,Marbella,18,58,,
 Muelle Ribera 1,Marbella,18,82,46,39.1
@@ -929,6 +928,7 @@ De la Cruz 20,Torremolinos,17,61,110,15.5
 Carlota Alexandri 194,Torremolinos,17,83,47,36.2
 Laguna Beach 8,Torrox,17,69,89,19.1
 Ricardo Soriano 12,Marbella,17,71,91,18.7
+Carlota Alessandri 83,Torremolinos,17,64,74,23.0
 Maritimo Rey de España 26,Fuengirola,17,71,39,43.6
 Nacional 340 266,Velez-Malaga,17,73,,
 Monte Duquesa 28,Manilva,17,101,72,23.6
@@ -1011,6 +1011,7 @@ Menta 6,Benalmadena,16,80,114,14.0
 Teniente Alcalde Joaquin Coronado 4,Torrox,16,79,60,26.7
 Peñoncillo 9,Torrox,16,89,47,34.0
 Alicia 2,Fuengirola,16,75,72,22.2
+Begoña 5,Fuengirola,16,99,60,26.7
 Alcazaba,Marbella,16,94,17,94.1
 Almez 1,Mijas,16,90,55,29.1
 Eugenio Gross 41,Málaga,16,66,14,114.3
@@ -1018,7 +1019,6 @@ Tamango Hill N,Torrox,15,85,22,68.2
 Lola Flores 7,Marbella,15,65,23,65.2
 Laguna Beach 6,Torrox,15,66,107,14.0
 Maritimo 39,Torremolinos,15,68,41,36.6
-Vista Africa 1,Estepona,15,87,121,12.4
 Cipres 1,Torrox,15,67,56,26.8
 Canarias 1,Nerja,15,46,24,62.5
 Clavel 6,Velez-Malaga,15,58,135,11.1
@@ -1072,6 +1072,7 @@ Lomas del Puerto 3,Marbella,15,89,55,27.3
 Casares del Mar 8,Casares,15,70,31,48.4
 Campo de la Iglesia 8,Velez-Malaga,15,79,90,16.7
 Carvajal 1,Fuengirola,15,81,67,22.4
+Colinas del Faro 20,Mijas,15,52,30,50.0
 Las Palmeras 4,Marbella,15,45,189,7.9
 Viñas del Golf 14,Casares,15,81,61,24.6
 Los Aguilares 1,Benahavis,15,82,84,17.9
@@ -1139,6 +1140,7 @@ Ricardo Soriano 20,Marbella,14,57,79,17.7
 Marina de Puente Romano,Marbella,14,83,78,17.9
 Frankonia-Real Zaragoza 5,Marbella,14,82,33,42.4
 Huelva de Calahonda 3,Mijas,14,76,53,26.4
+Vista Africa 1,Estepona,14,81,121,11.6
 Rodriguez Acosta 3,Nerja,14,78,21,66.7
 La Alzambra Fase 3 37,Marbella,14,89,59,23.7
 Alberto Morgenstern 14,Fuengirola,14,54,54,25.9
@@ -1192,7 +1194,6 @@ Las Orquideas 4,Fuengirola,14,65,110,12.7
 Antonio Belón 1,Marbella,14,62,123,11.4
 De Colon 34,Málaga,14,97,86,16.3
 Aries 19,Marbella,14,63,43,32.6
-Colinas del Faro 20,Mijas,14,50,30,46.7
 Europa de Calahonda 1,Mijas,14,83,94,14.9
 San Fermin 4,Benalmadena,14,62,52,26.9
 Andalucía 56,Torrox,14,63,140,10.0
@@ -1483,11 +1484,9 @@ Republica Checa 8,Estepona,12,86,30,40.0
 Paraiso del Sol 76,Velez-Malaga,12,62,48,25.0
 Balcones del Chaparral 1,Mijas,12,59,131,9.2
 Magallanes 6,Estepona,12,71,48,25.0
-Torrox 6,Rincon de la Victoria,12,42,130,9.2
 Dingo 2,Mijas,12,86,36,33.3
 Tejarejo C3-20,Competa,12,58,31,38.7
 Mar de Alboran 3,Mijas,12,65,69,17.4
-Begoña 5,Fuengirola,12,73,60,20.0
 Los Altos de los Monteros,Marbella,12,63,73,16.4
 Ferrandiz 29,Málaga,11,46,41,26.8
 Rotary Internacional 7,Marbella,11,56,46,23.9
@@ -1623,6 +1622,7 @@ Pablo Ruiz Picasso 39,Marbella,11,63,65,16.9
 Torrente Ballester 5,Marbella,11,66,116,9.5
 Navas Acosta 1,Frigiliana,11,34,19,57.9
 Rio Yeguas 6,Torremolinos,11,62,51,21.6
+Torrox 6,Rincon de la Victoria,11,38,130,8.5
 Estocolmo 8,Benalmadena,11,66,20,55.0
 Los Acebos 29,Marbella,11,78,16,68.8
 Encinar 47,Benalmadena,11,68,51,21.6
@@ -1700,7 +1700,6 @@ Juan Sebastian el Cano 2,Fuengirola,10,22,45,22.2
 Las Terrazas de Santa Maria Golf 1,Marbella,10,56,64,15.6
 Severo Ochoa 12,Marbella,10,50,75,13.3
 Carlota Alessandri 107,Torremolinos,10,36,44,22.7
-Madrid 6,Ojen,10,46,18,55.6
 Las Orquideas 1,Fuengirola,10,50,80,12.5
 Isabel Manoja 41,Torremolinos,10,56,120,8.3
 Marin Garcia 10,Málaga,10,47,21,47.6
@@ -1715,7 +1714,6 @@ De la Piña 4,Estepona,10,32,24,41.7
 Ollerias 12,Málaga,10,30,7,142.9
 Alberto Morgenstern 1,Fuengirola,10,70,80,12.5
 Almeria 34,Málaga,10,43,36,27.8
-Padre Mariana 1,Málaga,10,57,95,10.5
 Granados 6,Málaga,10,40,18,55.6
 Zafiro 446,Marbella,10,50,59,16.9
 De los Boliches 108,Fuengirola,10,48,69,14.5
@@ -1817,6 +1815,7 @@ Guarás 29,Mijas,10,67,26,38.5
 Republica Checa 1,Estepona,10,37,18,55.6
 Aliaria 1,Fuengirola,10,59,16,62.5
 Las Palmeras 1,Benalmadena,10,43,12,83.3
+Martinez Catena 4,Fuengirola,10,44,127,7.9
 De Mejico 31,Mijas,10,51,,
 Federico Garcia Lorca 1,Casares,10,53,30,33.3
 Miño 2,Rincon de la Victoria,10,52,41,24.4

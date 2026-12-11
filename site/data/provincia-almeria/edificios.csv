@@ -4,7 +4,7 @@ Tomillo 2,Vera,141,692
 Madrid 9,Pulpi,135,674
 Ciudad de Alicante 6,Vera,121,591
 Califato 5,Mojacar,104,494
-Sotavento 2,Vera,101,482
+Sotavento 2,Vera,103,490
 España 2,Pulpi,88,407
 Pintor Morales 2,Mojacar,87,347
 Mirador de la Marina 2,Mojacar,83,350
@@ -27,11 +27,11 @@ Clara Campoamor 7,Mojacar,47,241
 Tortuga Boba 5,Vera,46,158
 Del Mediterraneo 409,Mojacar,45,265
 Islas Canarias 9,Vera,43,200
-Ciudad de Cadiz 9,Roquetas de Mar,43,230
 Del Mulhacen 1,Vera,43,218
 Viena 2,Pulpi,42,199
-Playa Paraiso 1,Roquetas de Mar,42,153
+Ciudad de Cadiz 9,Roquetas de Mar,42,222
 Juan Sebastian el Cano 72,Vera,40,147
+Playa Paraiso 1,Roquetas de Mar,40,146
 Nuñez de Balboa 2,Vera,38,172
 Del Mar 9,Mojacar,37,182
 Las Encinas 50,Vicar,37,103
@@ -63,19 +63,19 @@ Costa Levante 1,Mojacar,26,137
 La Giralda 2,Vera,26,121
 Monaco 1,Roquetas de Mar,26,121
 Tirreno 10,Pulpi,26,117
-Americo Vespucio 11,Roquetas de Mar,26,88
 Cabina 16,"Ejido, el",26,116
 Atalayones 8,Mojacar,25,122
 Del Secano 43,Cuevas del Almanzora,25,119
 Arrayan 2,Vera,25,124
 Islas Canarias 19,Vera,25,118
+Americo Vespucio 11,Roquetas de Mar,25,84
 Geminis 1,Roquetas de Mar,25,82
 Costa Blanca 14,Roquetas de Mar,24,116
 Piragüismo 2,Almería,24,125
-Del Golf 1,Roquetas de Mar,24,118
 Helice 1,Nijar,23,119
 Alamo 1,Nijar,23,118
 Delfin 1,Vera,23,124
+Del Golf 1,Roquetas de Mar,23,114
 Medina Azahara 1,Vera,23,104
 Ciudad de Cadiz 14,Roquetas de Mar,23,91
 Belgica 8,Mojacar,22,94
@@ -166,7 +166,6 @@ Costa Levante 1,Mojacar,13,57
 Extremadura 1,Mojacar,13,46
 Ciudad de Cadiz 2,Roquetas de Mar,13,66
 Valle del Sol 1,Vera,13,72
-Carlos Iii 432,Roquetas de Mar,13,73
 De las Gaviotas 49,Roquetas de Mar,13,47
 Nuñez de Balboa 8,Vera,13,49
 Vera Colina 1,Vera,13,48
@@ -180,6 +179,7 @@ Sierra Almagro 2,Vera,12,64
 Jose Artes de Arcos 32,Almería,12,45
 Sabinar 34,Roquetas de Mar,12,56
 Mar Azul 131,"Ejido, el",12,58
+Carlos Iii 432,Roquetas de Mar,12,68
 Reino de España 184,Roquetas de Mar,12,37
 De los Castaños 2,Roquetas de Mar,12,56
 Duende 3,Mojacar,11,66
