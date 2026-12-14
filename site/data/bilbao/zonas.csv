@@ -1,10 +1,10 @@
 ﻿zona,viviendas_turisticas_registradas,plazas,viviendas_catastro,pct_viviendas_turisticas,anuncios_airbnb,anuncios_numero_valido,anuncios_sin_numero,anuncios_numero_fuera_registro,anuncios_licencia_compartida,anuncios_posiblemente_exentos,pct_anuncios_sin_numero_valido
 Casco Viejo,212,871,4071,5.2,292,222,45,7,6,10,17.8
-Abando,194,904,12426,1.6,194,129,47,9,3,2,28.9
+Abando,194,904,12426,1.6,194,129,48,9,3,1,29.4
 Indautxu,110,511,13105,0.8,115,89,16,7,0,2,20.0
 San Francisco,87,332,2852,3.1,72,57,11,2,2,0,18.1
 Uribarri,67,220,6299,1.1,77,53,16,2,3,2,23.4
-Iturralde,54,199,2768,2.0,48,38,10,0,0,0,20.8
+Iturralde,54,199,2768,2.0,47,37,10,0,0,0,21.3
 San Pedro de Deustu,49,194,10032,0.5,72,45,24,2,0,0,36.1
 Castaños,48,198,3167,1.5,78,69,8,1,0,0,11.5
 Santutxu,44,154,14421,0.3,71,45,26,0,0,0,36.6

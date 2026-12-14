@@ -1,8 +1,8 @@
 ﻿zona,viviendas_catastro,anuncios_airbnb,anuncios_por_100_viviendas,anuncios_revisados_muestra,pct_anuncios_sin_numero_valido
 Baños y Mendigo,1344,80,6.0,80,7.5
 Jeronimo y Avileses,2699,79,2.9,79,17.7
-El Carmen,9283,40,0.4,40,20.0
-Sucina,1875,37,2.0,35,20.0
+El Carmen,9283,40,0.4,40,17.5
+Sucina,1875,37,2.0,34,20.6
 San Juan,2773,19,0.7,19,
 San Pedro,1085,18,1.7,18,
 La Catedral,1383,17,1.2,17,
@@ -12,7 +12,7 @@ Vista Alegre,6771,16,0.2,16,
 San Lorenzo,1894,15,0.8,15,
 Guadalupe,3979,14,0.4,14,
 La Ñora,2659,14,0.5,14,
-La Alberca,6151,12,0.2,12,
+La Alberca,6151,12,0.2,11,
 Santiago y Zaraiche,6257,12,0.2,12,
 El Palmar,10020,11,0.1,11,
 Espinardo,6094,11,0.2,11,
