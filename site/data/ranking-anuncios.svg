@@ -10,8 +10,8 @@
 <rect x="300" y="176" width="705.5" height="30" rx="3" fill="#b3261e"/>
 <text x="1015.5" y="198" font-family="Public Sans,Helvetica,Arial,sans-serif" font-size="20" font-weight="700" fill="#142036">42,6 %</text>
 <text x="284" y="244" font-family="Public Sans,Helvetica,Arial,sans-serif" font-size="20" text-anchor="end" fill="#142036">Alicante</text>
-<rect x="300" y="222" width="700.5" height="30" rx="3" fill="#b3261e"/>
-<text x="1010.5" y="244" font-family="Public Sans,Helvetica,Arial,sans-serif" font-size="20" font-weight="700" fill="#142036">42,3 %</text>
+<rect x="300" y="222" width="702.2" height="30" rx="3" fill="#b3261e"/>
+<text x="1012.2" y="244" font-family="Public Sans,Helvetica,Arial,sans-serif" font-size="20" font-weight="700" fill="#142036">42,4 %</text>
 <text x="284" y="290" font-family="Public Sans,Helvetica,Arial,sans-serif" font-size="20" text-anchor="end" fill="#142036">Palma</text>
 <rect x="300" y="268" width="700.5" height="30" rx="3" fill="#d77a6f"/>
 <text x="1010.5" y="290" font-family="Public Sans,Helvetica,Arial,sans-serif" font-size="20" font-weight="700" fill="#142036">42,3 %</text>
@@ -19,8 +19,8 @@
 <rect x="300" y="314" width="667.4" height="30" rx="3" fill="#d77a6f"/>
 <text x="977.4" y="336" font-family="Public Sans,Helvetica,Arial,sans-serif" font-size="20" font-weight="700" fill="#142036">40,3 %</text>
 <text x="284" y="382" font-family="Public Sans,Helvetica,Arial,sans-serif" font-size="20" text-anchor="end" fill="#142036">Zaragoza</text>
-<rect x="300" y="360" width="573.0" height="30" rx="3" fill="#d77a6f"/>
-<text x="883.0" y="382" font-family="Public Sans,Helvetica,Arial,sans-serif" font-size="20" font-weight="700" fill="#142036">34,6 %</text>
+<rect x="300" y="360" width="578.0" height="30" rx="3" fill="#d77a6f"/>
+<text x="888.0" y="382" font-family="Public Sans,Helvetica,Arial,sans-serif" font-size="20" font-weight="700" fill="#142036">34,9 %</text>
 <text x="284" y="428" font-family="Public Sans,Helvetica,Arial,sans-serif" font-size="20" text-anchor="end" fill="#142036">Sevilla</text>
 <rect x="300" y="406" width="493.5" height="30" rx="3" fill="#d77a6f"/>
 <text x="803.5" y="428" font-family="Public Sans,Helvetica,Arial,sans-serif" font-size="20" font-weight="700" fill="#142036">29,8 %</text>
@@ -34,11 +34,11 @@
 <rect x="300" y="544" width="321.3" height="30" rx="3" fill="#d77a6f"/>
 <text x="631.3" y="566" font-family="Public Sans,Helvetica,Arial,sans-serif" font-size="20" font-weight="700" fill="#142036">19,4 %</text>
 <text x="284" y="612" font-family="Public Sans,Helvetica,Arial,sans-serif" font-size="20" text-anchor="end" fill="#142036">Las Palmas de Gran Canaria</text>
-<rect x="300" y="590" width="255.0" height="30" rx="3" fill="#d77a6f"/>
-<text x="565.0" y="612" font-family="Public Sans,Helvetica,Arial,sans-serif" font-size="20" font-weight="700" fill="#142036">15,4 %</text>
+<rect x="300" y="590" width="256.7" height="30" rx="3" fill="#d77a6f"/>
+<text x="566.7" y="612" font-family="Public Sans,Helvetica,Arial,sans-serif" font-size="20" font-weight="700" fill="#142036">15,5 %</text>
 <text x="284" y="658" font-family="Public Sans,Helvetica,Arial,sans-serif" font-size="20" text-anchor="end" fill="#142036">Murcia</text>
 <rect x="300" y="636" width="251.7" height="30" rx="3" fill="#d77a6f"/>
 <text x="561.7" y="658" font-family="Public Sans,Helvetica,Arial,sans-serif" font-size="20" font-weight="700" fill="#142036">15,2 %</text>
-<text x="40" y="694" font-family="Public Sans,Helvetica,Arial,sans-serif" font-size="16" fill="#5d6779">Fuente: tienelicencia.com/ranking, a partir de los registros oficiales de turismo e Inside Airbnb. Datos al 17 de diciembre de 2026.</text>
+<text x="40" y="694" font-family="Public Sans,Helvetica,Arial,sans-serif" font-size="16" fill="#5d6779">Fuente: tienelicencia.com/ranking, a partir de los registros oficiales de turismo e Inside Airbnb. Datos al 18 de diciembre de 2026.</text>
 <text x="40" y="718" font-family="Public Sans,Helvetica,Arial,sans-serif" font-size="16" fill="#5d6779">No mostrar un número válido no demuestra que la vivienda no tenga licencia. Sin Madrid: allí mostrarlo no es obligatorio.</text>
 </svg>
