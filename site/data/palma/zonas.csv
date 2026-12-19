@@ -1,11 +1,11 @@
 ﻿zona,viviendas_catastro,anuncios_airbnb,anuncios_numero_valido,anuncios_sin_numero,anuncios_numero_fuera_registro,anuncios_licencia_compartida,anuncios_posiblemente_exentos,pct_anuncios_sin_numero_valido
 La Llotja,1100,52,14,27,3,0,8,57.7
-El Sindicat,2370,49,12,27,0,0,10,55.1
-Les Meravelles,2595,47,20,16,1,5,5,36.2
+El Sindicat,2370,48,12,26,0,0,10,54.2
+Les Meravelles,2595,46,19,16,1,5,5,37.0
 L'Arenal,3380,39,10,19,8,0,1,69.2
-Can Pastilla,3122,38,14,15,5,0,3,52.6
+Can Pastilla,3122,37,13,16,5,0,2,56.8
 Son Armadams,3803,32,5,20,2,0,5,68.8
-Camp d'en Serralta,5549,29,8,11,1,0,8,41.4
+Camp d'en Serralta,5549,29,8,12,1,0,7,44.8
 Cort,874,26,5,9,3,0,9,46.2
 El Terreno,3324,25,14,4,1,0,6,20.0
 Gènova,920,25,21,1,1,0,2,8.0
@@ -21,7 +21,7 @@ Sant Agustí,2672,19,11,4,1,1,2,26.3
 Foners,6549,18,3,4,7,0,4,61.1
 La Missió,916,18,5,9,1,0,3,55.6
 El Coll d'en Rabassa,4788,17,8,5,2,0,2,41.2
-L'Aranjassa,381,16,5,0,7,2,0,43.8
+L'Aranjassa,381,17,5,0,8,2,0,47.1
 Son Sardina,1036,16,10,0,1,4,1,6.2
 Sant Jordi,1332,15,7,0,1,2,1,6.7
 Establiments,894,13,,,,,,
@@ -43,10 +43,10 @@ Son Dameto,2997,7,,,,,,
 Son Canals,2359,6,,,,,,
 Son Dureta,894,6,,,,,,
 Zona Portuària,,6,,,,,,
+Polígon de Llevant,2804,5,,,,,,
 Son Xigala,1742,5,,,,,,
 El Jonquet,470,4,,,,,,
 La Indioteria (Rural),473,4,,,,,,
-Polígon de Llevant,2804,4,,,,,,
 Son Roca,854,4,,,,,,
 El Sercar de la Real,1931,3,,,,,,
 Puig de Sant Pere,201,3,,,,,,
