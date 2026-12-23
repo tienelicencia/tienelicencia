@@ -1,7 +1,7 @@
 ﻿zona,viviendas_catastro,anuncios_airbnb,anuncios_numero_valido,anuncios_sin_numero,anuncios_numero_fuera_registro,anuncios_licencia_compartida,anuncios_posiblemente_exentos,pct_anuncios_sin_numero_valido
 La Llotja,1100,52,14,27,3,0,8,57.7
-El Sindicat,2370,47,12,26,0,0,9,55.3
-Les Meravelles,2595,46,19,17,1,5,4,39.1
+El Sindicat,2370,47,12,27,0,0,8,57.4
+Les Meravelles,2595,47,20,17,1,5,4,38.3
 L'Arenal,3380,39,10,19,8,0,1,69.2
 Can Pastilla,3122,36,12,16,5,0,2,58.3
 Son Armadams,3803,32,5,20,2,0,5,68.8
@@ -14,7 +14,7 @@ La Casa Blanca,413,24,10,6,6,0,0,50.0
 Santa Catalina,4190,23,5,11,0,0,7,47.8
 El Molinar,4329,21,15,4,0,0,2,19.0
 Sant Nicolau,991,21,4,13,0,0,4,61.9
-Cala Major,3092,20,4,8,0,0,8,40.0
+Cala Major,3092,20,4,9,0,0,7,45.0
 Sant Jaume,763,20,3,5,9,0,3,70.0
 La Bonanova,1332,19,8,7,1,0,3,42.1
 Sant Agustí,2672,19,11,4,1,1,2,26.3
@@ -25,7 +25,7 @@ L'Aranjassa,381,17,5,0,8,2,0,47.1
 Son Sardina,1036,16,10,0,1,4,1,6.2
 Sant Jordi,1332,15,7,0,1,2,1,6.7
 Establiments,894,13,,,,,,
-Monti - Sion,535,12,,,,,,
+Monti - Sion,535,13,,,,,,
 Son Espanyolet,3197,12,,,,,,
 Portopí,1501,11,,,,,,
 Arxiduc,2688,10,,,,,,
