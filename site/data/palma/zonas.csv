@@ -1,5 +1,5 @@
 ﻿zona,viviendas_catastro,anuncios_airbnb,anuncios_numero_valido,anuncios_sin_numero,anuncios_numero_fuera_registro,anuncios_licencia_compartida,anuncios_posiblemente_exentos,pct_anuncios_sin_numero_valido
-La Llotja,1100,52,14,27,3,0,8,57.7
+La Llotja,1100,52,14,28,3,0,7,59.6
 El Sindicat,2370,47,12,27,0,0,8,57.4
 Les Meravelles,2595,47,20,17,1,5,4,38.3
 L'Arenal,3380,39,10,19,8,0,1,69.2
@@ -18,8 +18,8 @@ Cala Major,3092,20,4,9,0,0,7,45.0
 Sant Jaume,763,20,3,5,9,0,3,70.0
 La Bonanova,1332,19,8,7,1,0,3,42.1
 Sant Agustí,2672,19,11,4,1,1,2,26.3
-La Missió,916,18,5,9,1,0,3,55.6
-El Coll d'en Rabassa,4788,17,8,5,2,0,2,41.2
+La Missió,916,18,5,10,1,0,2,61.1
+El Coll d'en Rabassa,4788,17,8,6,2,0,1,47.1
 Foners,6549,17,3,3,7,0,4,58.8
 L'Aranjassa,381,17,5,0,8,2,0,47.1
 Son Sardina,1036,16,10,0,1,4,1,6.2
@@ -39,8 +39,8 @@ Son Vida,883,8,,,,,,
 Bons Aires,7726,7,,,,,,
 El Mercat,1297,7,,,,,,
 Marqués de la Fontsanta,2662,7,,,,,,
-Son Dameto,2997,7,,,,,,
 Son Canals,2359,6,,,,,,
+Son Dameto,2997,6,,,,,,
 Son Dureta,894,6,,,,,,
 Zona Portuària,,6,,,,,,
 Polígon de Llevant,2804,5,,,,,,
