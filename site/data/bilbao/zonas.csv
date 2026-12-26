@@ -1,10 +1,10 @@
 ﻿zona,viviendas_turisticas_registradas,plazas,viviendas_catastro,pct_viviendas_turisticas,anuncios_airbnb,anuncios_numero_valido,anuncios_sin_numero,anuncios_numero_fuera_registro,anuncios_licencia_compartida,anuncios_posiblemente_exentos,pct_anuncios_sin_numero_valido
-Casco Viejo,211,864,4071,5.2,289,221,48,7,6,5,19.0
+Casco Viejo,211,864,4071,5.2,290,221,49,7,6,5,19.3
 Abando,194,904,12426,1.6,194,128,50,9,3,1,30.4
-Indautxu,110,511,13105,0.8,117,89,18,7,0,2,21.4
+Indautxu,110,511,13105,0.8,116,89,18,6,0,2,20.7
 San Francisco,87,332,2852,3.1,70,57,10,2,1,0,17.1
-Uribarri,70,231,6299,1.1,76,52,16,2,3,2,23.7
-Iturralde,54,199,2768,2.0,48,38,10,0,0,0,20.8
+Uribarri,70,231,6299,1.1,75,52,16,2,2,2,24.0
+Iturralde,54,199,2768,2.0,47,37,10,0,0,0,21.3
 Castaños,49,205,3167,1.5,74,65,8,1,0,0,12.2
 San Pedro de Deustu,49,194,10032,0.5,72,45,24,2,0,0,36.1
 Santutxu,44,154,14421,0.3,70,49,21,0,0,0,30.0
@@ -33,7 +33,7 @@ Diseminado (Uribarri),3,24,605,0.5,3,,,,,,
 Masustegi-Monte Caramelo,3,9,1840,0.2,3,,,,,,
 Otxarkoaga,3,12,4303,0.1,8,,,,,,
 San Adrian,3,13,2019,0.1,3,,,,,,
-Ciudad Jardin,2,6,488,0.4,6,,,,,,
+Ciudad Jardin,2,6,488,0.4,5,,,,,,
 Arangoiti,1,4,1296,0.1,0,,,,,,
 Diseminado (Deusto),1,6,665,0.2,3,,,,,,
 La Ribera,1,3,,,2,,,,,,
