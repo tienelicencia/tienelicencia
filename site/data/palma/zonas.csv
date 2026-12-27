@@ -1,6 +1,6 @@
 ﻿zona,viviendas_catastro,anuncios_airbnb,anuncios_numero_valido,anuncios_sin_numero,anuncios_numero_fuera_registro,anuncios_licencia_compartida,anuncios_posiblemente_exentos,pct_anuncios_sin_numero_valido
-La Llotja,1100,52,14,29,3,0,6,61.5
-El Sindicat,2370,47,12,27,0,0,8,57.4
+La Llotja,1100,52,14,30,3,0,5,63.5
+El Sindicat,2370,47,12,28,0,0,7,59.6
 Les Meravelles,2595,47,20,17,1,5,4,38.3
 L'Arenal,3380,39,10,19,8,0,1,69.2
 Can Pastilla,3122,35,12,16,4,0,2,57.1
@@ -13,21 +13,21 @@ El Pil·larí,792,24,7,15,2,0,0,70.8
 La Casa Blanca,413,24,10,6,6,0,0,50.0
 Santa Catalina,4190,23,5,11,0,0,7,47.8
 El Molinar,4329,21,15,5,0,0,1,23.8
-Sant Nicolau,991,21,4,13,0,0,4,61.9
+Sant Nicolau,991,21,4,14,0,0,3,66.7
 Cala Major,3092,20,4,11,0,0,5,55.0
 Sant Jaume,763,20,3,5,9,0,3,70.0
 La Bonanova,1332,19,8,7,1,0,3,42.1
 Sant Agustí,2672,19,11,4,1,1,2,26.3
 La Missió,916,18,5,10,1,0,2,61.1
-El Coll d'en Rabassa,4788,17,8,6,2,0,1,47.1
 Foners,6549,17,3,3,7,0,4,58.8
 L'Aranjassa,381,17,5,0,8,2,0,47.1
+El Coll d'en Rabassa,4788,16,7,6,2,0,1,50.0
 Son Sardina,1036,16,10,0,1,4,1,6.2
 Sant Jordi,1332,15,7,0,1,2,1,6.7
-Establiments,894,13,,,,,,
+Establiments,894,14,,,,,,
 Monti - Sion,535,13,,,,,,
-Son Espanyolet,3197,12,,,,,,
 Portopí,1501,11,,,,,,
+Son Espanyolet,3197,11,,,,,,
 Arxiduc,2688,10,,,,,,
 Jaume III,1309,10,,,,,,
 Plaça de Toros,6653,9,,,,,,
