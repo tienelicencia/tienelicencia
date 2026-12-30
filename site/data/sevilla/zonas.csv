@@ -1,18 +1,18 @@
 ﻿zona,viviendas_turisticas_registradas,plazas,viviendas_catastro,pct_viviendas_turisticas,anuncios_airbnb,anuncios_numero_valido,anuncios_sin_numero,anuncios_numero_fuera_registro,anuncios_licencia_compartida,anuncios_posiblemente_exentos,pct_anuncios_sin_numero_valido
-Alfalfa,828,3980,3168,26.1,895,571,204,67,20,17,30.3
+Alfalfa,828,3980,3168,26.1,895,571,205,67,20,17,30.4
 Feria,662,2963,3547,18.7,556,331,123,53,18,10,31.7
-Triana Casco Antiguo,628,2912,4225,14.9,506,311,139,34,12,5,34.2
+Triana Casco Antiguo,628,2912,4225,14.9,505,311,138,34,12,5,34.1
 Arenal,623,3269,2130,29.2,628,394,167,26,6,21,30.7
 Santa Cruz,599,3180,1685,35.5,654,400,172,54,8,6,34.6
-San Bartolomé,567,2760,2359,24.0,599,414,130,32,6,4,27.0
-San Gil,503,2121,3930,12.8,336,232,56,23,8,9,23.5
-"Encarnación, Regina",453,2143,2463,18.4,412,254,99,23,12,13,29.6
+San Bartolomé,567,2760,2359,24.0,598,414,130,31,6,4,26.9
+San Gil,503,2121,3930,12.8,335,232,55,23,8,9,23.3
+"Encarnación, Regina",453,2143,2463,18.4,411,253,99,23,12,13,29.7
 San Vicente,425,2077,3213,13.2,343,219,74,15,9,9,25.9
 Santa Catalina,405,1834,2713,14.9,291,193,62,19,9,4,27.8
 Triana Este,373,1608,7395,5.0,215,133,55,13,2,9,31.6
 San Lorenzo,363,1709,2564,14.2,277,153,101,9,5,4,39.7
 San Julián,314,1361,3182,9.9,223,146,49,5,7,4,24.2
-Museo,268,1424,3044,8.8,274,142,98,18,1,7,42.3
+Museo,268,1424,3044,8.8,273,141,98,18,1,7,42.5
 Triana Oeste,263,1210,8164,3.2,156,89,42,7,2,5,31.4
 Los Remedios,223,1143,11064,2.0,144,99,33,8,0,2,28.5
 San Bernardo,151,838,1917,7.9,104,68,26,5,0,0,29.8
@@ -35,7 +35,7 @@ Barrio León,38,224,1423,2.7,16,11,5,0,0,0,31.2
 no asignado,38,143,2931,1.3,24,19,2,1,0,0,12.5
 "Tiro de Línea, Santa Genoveva",35,168,2692,1.3,9,,,,,,
 "Carretera de Carmona, María Auxiliadora, Fontanal",33,166,2523,1.3,31,25,6,0,0,0,19.4
-Ciudad Jardín,30,169,1943,1.5,17,9,2,0,1,3,11.8
+Ciudad Jardín,30,169,1943,1.5,17,8,3,0,1,3,17.6
 Pio XII,30,131,2511,1.2,21,12,5,0,1,3,23.8
 Huerta de la Salud,29,149,2132,1.4,32,20,7,2,2,1,28.1
 Bellavista,26,145,8711,0.3,25,11,10,0,0,0,40.0
@@ -64,7 +64,7 @@ Bda. Pino Montano,9,35,12737,0.1,6,,,,,,
 Las Huertas,9,50,1916,0.5,3,,,,,,
 Santa Clara,9,70,2731,0.3,11,,,,,,
 Arbol Gordo,8,26,624,1.3,3,,,,,,
-Juan XXIII,8,38,3395,0.2,22,13,0,1,2,6,4.5
+Juan XXIII,8,38,3395,0.2,20,12,0,0,2,6,0.0
 La Bachillera,8,39,698,1.1,11,,,,,,
 Las Avenidas,8,45,1484,0.5,5,,,,,,
 "Prado, Parque María Luisa",8,47,257,3.1,5,,,,,,
