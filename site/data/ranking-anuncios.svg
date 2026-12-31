@@ -5,40 +5,40 @@
 <text x="40" y="94" font-family="Public Sans,Helvetica,Arial,sans-serif" font-size="20" fill="#5d6779">Grandes ciudades españolas, diciembre de 2026. % de los anuncios analizados.</text>
 <text x="284" y="152" font-family="Public Sans,Helvetica,Arial,sans-serif" font-size="20" text-anchor="end" fill="#142036">Palma</text>
 <rect x="300" y="130" width="780.0" height="30" rx="3" fill="#b3261e"/>
-<text x="1090.0" y="152" font-family="Public Sans,Helvetica,Arial,sans-serif" font-size="20" font-weight="700" fill="#142036">47,9 %</text>
+<text x="1090.0" y="152" font-family="Public Sans,Helvetica,Arial,sans-serif" font-size="20" font-weight="700" fill="#142036">48,2 %</text>
 <text x="284" y="198" font-family="Public Sans,Helvetica,Arial,sans-serif" font-size="20" text-anchor="end" fill="#142036">Valladolid</text>
-<rect x="300" y="176" width="767.0" height="30" rx="3" fill="#b3261e"/>
-<text x="1077.0" y="198" font-family="Public Sans,Helvetica,Arial,sans-serif" font-size="20" font-weight="700" fill="#142036">47,1 %</text>
+<rect x="300" y="176" width="762.2" height="30" rx="3" fill="#b3261e"/>
+<text x="1072.2" y="198" font-family="Public Sans,Helvetica,Arial,sans-serif" font-size="20" font-weight="700" fill="#142036">47,1 %</text>
 <text x="284" y="244" font-family="Public Sans,Helvetica,Arial,sans-serif" font-size="20" text-anchor="end" fill="#142036">Valencia</text>
-<rect x="300" y="222" width="750.7" height="30" rx="3" fill="#b3261e"/>
-<text x="1060.7" y="244" font-family="Public Sans,Helvetica,Arial,sans-serif" font-size="20" font-weight="700" fill="#142036">46,1 %</text>
+<rect x="300" y="222" width="752.5" height="30" rx="3" fill="#b3261e"/>
+<text x="1062.5" y="244" font-family="Public Sans,Helvetica,Arial,sans-serif" font-size="20" font-weight="700" fill="#142036">46,5 %</text>
 <text x="284" y="290" font-family="Public Sans,Helvetica,Arial,sans-serif" font-size="20" text-anchor="end" fill="#142036">Alicante</text>
-<rect x="300" y="268" width="729.5" height="30" rx="3" fill="#d77a6f"/>
-<text x="1039.5" y="290" font-family="Public Sans,Helvetica,Arial,sans-serif" font-size="20" font-weight="700" fill="#142036">44,8 %</text>
+<rect x="300" y="268" width="725.0" height="30" rx="3" fill="#d77a6f"/>
+<text x="1035.0" y="290" font-family="Public Sans,Helvetica,Arial,sans-serif" font-size="20" font-weight="700" fill="#142036">44,8 %</text>
 <text x="284" y="336" font-family="Public Sans,Helvetica,Arial,sans-serif" font-size="20" text-anchor="end" fill="#142036">Barcelona</text>
-<rect x="300" y="314" width="656.2" height="30" rx="3" fill="#d77a6f"/>
-<text x="966.2" y="336" font-family="Public Sans,Helvetica,Arial,sans-serif" font-size="20" font-weight="700" fill="#142036">40,3 %</text>
+<rect x="300" y="314" width="652.2" height="30" rx="3" fill="#d77a6f"/>
+<text x="962.2" y="336" font-family="Public Sans,Helvetica,Arial,sans-serif" font-size="20" font-weight="700" fill="#142036">40,3 %</text>
 <text x="284" y="382" font-family="Public Sans,Helvetica,Arial,sans-serif" font-size="20" text-anchor="end" fill="#142036">Zaragoza</text>
-<rect x="300" y="360" width="633.4" height="30" rx="3" fill="#d77a6f"/>
-<text x="943.4" y="382" font-family="Public Sans,Helvetica,Arial,sans-serif" font-size="20" font-weight="700" fill="#142036">38,9 %</text>
+<rect x="300" y="360" width="629.5" height="30" rx="3" fill="#d77a6f"/>
+<text x="939.5" y="382" font-family="Public Sans,Helvetica,Arial,sans-serif" font-size="20" font-weight="700" fill="#142036">38,9 %</text>
 <text x="284" y="428" font-family="Public Sans,Helvetica,Arial,sans-serif" font-size="20" text-anchor="end" fill="#142036">Málaga</text>
-<rect x="300" y="406" width="501.5" height="30" rx="3" fill="#d77a6f"/>
-<text x="811.5" y="428" font-family="Public Sans,Helvetica,Arial,sans-serif" font-size="20" font-weight="700" fill="#142036">30,8 %</text>
+<rect x="300" y="406" width="500.0" height="30" rx="3" fill="#d77a6f"/>
+<text x="810.0" y="428" font-family="Public Sans,Helvetica,Arial,sans-serif" font-size="20" font-weight="700" fill="#142036">30,9 %</text>
 <text x="284" y="474" font-family="Public Sans,Helvetica,Arial,sans-serif" font-size="20" text-anchor="end" fill="#142036">Sevilla</text>
-<rect x="300" y="452" width="486.9" height="30" rx="3" fill="#d77a6f"/>
-<text x="796.9" y="474" font-family="Public Sans,Helvetica,Arial,sans-serif" font-size="20" font-weight="700" fill="#142036">29,9 %</text>
+<rect x="300" y="452" width="483.9" height="30" rx="3" fill="#d77a6f"/>
+<text x="793.9" y="474" font-family="Public Sans,Helvetica,Arial,sans-serif" font-size="20" font-weight="700" fill="#142036">29,9 %</text>
 <text x="284" y="520" font-family="Public Sans,Helvetica,Arial,sans-serif" font-size="20" text-anchor="end" fill="#142036">Bilbao</text>
-<rect x="300" y="498" width="428.3" height="30" rx="3" fill="#d77a6f"/>
-<text x="738.3" y="520" font-family="Public Sans,Helvetica,Arial,sans-serif" font-size="20" font-weight="700" fill="#142036">26,3 %</text>
+<rect x="300" y="498" width="427.2" height="30" rx="3" fill="#d77a6f"/>
+<text x="737.2" y="520" font-family="Public Sans,Helvetica,Arial,sans-serif" font-size="20" font-weight="700" fill="#142036">26,4 %</text>
 <text x="284" y="566" font-family="Public Sans,Helvetica,Arial,sans-serif" font-size="20" text-anchor="end" fill="#142036">Córdoba</text>
-<rect x="300" y="544" width="325.7" height="30" rx="3" fill="#d77a6f"/>
-<text x="635.7" y="566" font-family="Public Sans,Helvetica,Arial,sans-serif" font-size="20" font-weight="700" fill="#142036">20 %</text>
+<rect x="300" y="544" width="323.7" height="30" rx="3" fill="#d77a6f"/>
+<text x="633.7" y="566" font-family="Public Sans,Helvetica,Arial,sans-serif" font-size="20" font-weight="700" fill="#142036">20 %</text>
 <text x="284" y="612" font-family="Public Sans,Helvetica,Arial,sans-serif" font-size="20" text-anchor="end" fill="#142036">Las Palmas de Gran Canaria</text>
-<rect x="300" y="590" width="265.4" height="30" rx="3" fill="#d77a6f"/>
-<text x="575.4" y="612" font-family="Public Sans,Helvetica,Arial,sans-serif" font-size="20" font-weight="700" fill="#142036">16,3 %</text>
+<rect x="300" y="590" width="263.8" height="30" rx="3" fill="#d77a6f"/>
+<text x="573.8" y="612" font-family="Public Sans,Helvetica,Arial,sans-serif" font-size="20" font-weight="700" fill="#142036">16,3 %</text>
 <text x="284" y="658" font-family="Public Sans,Helvetica,Arial,sans-serif" font-size="20" text-anchor="end" fill="#142036">Murcia</text>
-<rect x="300" y="636" width="247.5" height="30" rx="3" fill="#d77a6f"/>
-<text x="557.5" y="658" font-family="Public Sans,Helvetica,Arial,sans-serif" font-size="20" font-weight="700" fill="#142036">15,2 %</text>
+<rect x="300" y="636" width="246.0" height="30" rx="3" fill="#d77a6f"/>
+<text x="556.0" y="658" font-family="Public Sans,Helvetica,Arial,sans-serif" font-size="20" font-weight="700" fill="#142036">15,2 %</text>
 <text x="40" y="694" font-family="Public Sans,Helvetica,Arial,sans-serif" font-size="16" fill="#5d6779">Fuente: tienelicencia.com/ranking, a partir de los registros oficiales de turismo e Inside Airbnb. Datos al 31 de diciembre de 2026.</text>
 <text x="40" y="718" font-family="Public Sans,Helvetica,Arial,sans-serif" font-size="16" fill="#5d6779">No mostrar un número válido no demuestra que la vivienda no tenga licencia. Sin Madrid: allí mostrarlo no es obligatorio.</text>
 </svg>
