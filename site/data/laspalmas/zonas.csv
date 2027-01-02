@@ -1,19 +1,19 @@
 ﻿zona,viviendas_catastro,anuncios_airbnb,anuncios_por_100_viviendas,anuncios_revisados_muestra,pct_anuncios_sin_numero_valido
-Santa Catalina - Canteras,15127,910,6.0,907,17.3
-La Isleta,10493,303,2.9,300,11.7
-Guanarteme,13007,279,2.1,279,24.7
-Ciudad Jardin,2046,100,4.9,100,3.0
+Santa Catalina - Canteras,15127,909,6.0,905,16.7
+La Isleta,10493,310,3.0,310,12.6
+Guanarteme,13007,279,2.1,279,24.0
+Ciudad Jardin,2046,99,4.8,99,3.0
 Vegueta,2090,87,4.2,87,12.6
 Triana,4732,61,1.3,61,13.1
-Alcaravaneras,6108,53,0.9,53,13.2
-Canalejas,4020,32,0.8,32,15.6
+Alcaravaneras,6108,51,0.8,51,15.7
+Canalejas,4020,34,0.8,34,14.7
 Schamann,6842,21,0.3,21,
 Lugo,4762,20,0.4,20,
 Diseminado (Tamaraceite-San Lorenzo-Tenoya),2311,14,0.6,14,
 "Diseminado (Vegueta, Cono Sur y Tafira)",670,13,1.9,13,
 Las Torres,6248,13,0.2,13,
-Escaleritas,8741,12,0.1,12,
 San Antonio,937,12,1.3,12,
+Escaleritas,8741,11,0.1,11,
 San Juan - San Jose,2841,11,0.4,11,
 Tafira Alta,1113,10,0.9,10,
 Las Rehoyas,4769,8,0.2,8,
@@ -53,7 +53,6 @@ Lomo los Frailes,1590,1,0.1,1,
 Montequemado,123,1,0.8,1,
 Pico Viento,126,1,0.8,1,
 Rehoyas Altas,710,1,0.1,1,
-Santa Margarita,216,1,0.5,1,
 Siete Puertas,128,1,0.8,1,
 Vega de San Jose,3586,1,0.0,1,
 Almatriche Bajo,770,0,0.0,,
@@ -103,4 +102,5 @@ Piletas,564,0,0.0,,
 Risco Negro,106,0,0.0,,
 San Fco. de Paula,492,0,0.0,,
 San Jose del Alamo,116,0,0.0,,
+Santa Margarita,216,0,0.0,,
 Tres Palmas,508,0,0.0,,

@@ -19,8 +19,8 @@
 <rect x="300" y="314" width="653.5" height="30" rx="3" fill="#d77a6f"/>
 <text x="963.5" y="336" font-family="Public Sans,Helvetica,Arial,sans-serif" font-size="20" font-weight="700" fill="#142036">40,3 %</text>
 <text x="284" y="382" font-family="Public Sans,Helvetica,Arial,sans-serif" font-size="20" text-anchor="end" fill="#142036">Zaragoza</text>
-<rect x="300" y="360" width="635.7" height="30" rx="3" fill="#d77a6f"/>
-<text x="945.7" y="382" font-family="Public Sans,Helvetica,Arial,sans-serif" font-size="20" font-weight="700" fill="#142036">39,2 %</text>
+<rect x="300" y="360" width="648.6" height="30" rx="3" fill="#d77a6f"/>
+<text x="958.6" y="382" font-family="Public Sans,Helvetica,Arial,sans-serif" font-size="20" font-weight="700" fill="#142036">40 %</text>
 <text x="284" y="428" font-family="Public Sans,Helvetica,Arial,sans-serif" font-size="20" text-anchor="end" fill="#142036">Málaga</text>
 <rect x="300" y="406" width="502.7" height="30" rx="3" fill="#d77a6f"/>
 <text x="812.7" y="428" font-family="Public Sans,Helvetica,Arial,sans-serif" font-size="20" font-weight="700" fill="#142036">31 %</text>
@@ -31,14 +31,14 @@
 <rect x="300" y="498" width="426.5" height="30" rx="3" fill="#d77a6f"/>
 <text x="736.5" y="520" font-family="Public Sans,Helvetica,Arial,sans-serif" font-size="20" font-weight="700" fill="#142036">26,3 %</text>
 <text x="284" y="566" font-family="Public Sans,Helvetica,Arial,sans-serif" font-size="20" text-anchor="end" fill="#142036">Córdoba</text>
-<rect x="300" y="544" width="329.2" height="30" rx="3" fill="#d77a6f"/>
-<text x="639.2" y="566" font-family="Public Sans,Helvetica,Arial,sans-serif" font-size="20" font-weight="700" fill="#142036">20,3 %</text>
+<rect x="300" y="544" width="332.4" height="30" rx="3" fill="#d77a6f"/>
+<text x="642.4" y="566" font-family="Public Sans,Helvetica,Arial,sans-serif" font-size="20" font-weight="700" fill="#142036">20,5 %</text>
 <text x="284" y="612" font-family="Public Sans,Helvetica,Arial,sans-serif" font-size="20" text-anchor="end" fill="#142036">Las Palmas de Gran Canaria</text>
-<rect x="300" y="590" width="264.3" height="30" rx="3" fill="#d77a6f"/>
-<text x="574.3" y="612" font-family="Public Sans,Helvetica,Arial,sans-serif" font-size="20" font-weight="700" fill="#142036">16,3 %</text>
+<rect x="300" y="590" width="259.5" height="30" rx="3" fill="#d77a6f"/>
+<text x="569.5" y="612" font-family="Public Sans,Helvetica,Arial,sans-serif" font-size="20" font-weight="700" fill="#142036">16 %</text>
 <text x="284" y="658" font-family="Public Sans,Helvetica,Arial,sans-serif" font-size="20" text-anchor="end" fill="#142036">Murcia</text>
 <rect x="300" y="636" width="248.1" height="30" rx="3" fill="#d77a6f"/>
 <text x="558.1" y="658" font-family="Public Sans,Helvetica,Arial,sans-serif" font-size="20" font-weight="700" fill="#142036">15,3 %</text>
-<text x="40" y="694" font-family="Public Sans,Helvetica,Arial,sans-serif" font-size="16" fill="#5d6779">Fuente: tienelicencia.com/ranking, a partir de los registros oficiales de turismo e Inside Airbnb. Datos al 1 de enero de 2027.</text>
+<text x="40" y="694" font-family="Public Sans,Helvetica,Arial,sans-serif" font-size="16" fill="#5d6779">Fuente: tienelicencia.com/ranking, a partir de los registros oficiales de turismo e Inside Airbnb. Datos al 2 de enero de 2027.</text>
 <text x="40" y="718" font-family="Public Sans,Helvetica,Arial,sans-serif" font-size="16" fill="#5d6779">No mostrar un número válido no demuestra que la vivienda no tenga licencia. Sin Madrid: allí mostrarlo no es obligatorio.</text>
 </svg>
